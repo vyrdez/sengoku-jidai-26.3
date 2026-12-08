@@ -1,0 +1,11 @@
+{
+  "values": [
+    "minecraft:netherrack",
+    "minecraft:cobbled_deepslate",
+    "minecraft:deepslate",
+    "minecraft:end_stone",
+	  "minecraft:stone",
+	  "minecraft:granite",
+    "minecraft:dirt"
+  ]
+}

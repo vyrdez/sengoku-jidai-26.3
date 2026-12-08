@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "sengoku:straw_cape",
+    "minecraft:white_dye"
+  ],
+  "result": {
+    "id": "sengoku:white_straw_cape",
+    "count": 1
+  }
+}

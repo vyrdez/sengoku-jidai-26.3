@@ -1,0 +1,48 @@
+{
+  "feature": {
+    "type": "minecraft:ore",
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "end_stone"
+        },
+        "state": {
+          "id": "end_stone_bricks"
+        }
+      }
+    ],
+    "size": 15,
+    "discard_chance_on_air_exposure": 0
+  },
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 19
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "absolute": 0
+      }
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "blocks": [
+          "minecraft:air",
+          "minecraft:basalt",
+          "minecraft:end_stone"
+        ]
+      }
+    }
+  ]
+}

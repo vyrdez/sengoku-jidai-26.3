@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "shioh:foliage/trees/dark_forest/autumnal/dark_tree2",
+  "features": [
+    {
+      "chance": 0.4,
+      "feature": "shioh:foliage/trees/dark_forest/autumnal/dark_tree1"
+    },
+    {
+      "chance": 0.8,
+      "feature": "shioh:foliage/trees/dark_forest/autumnal/dark_tree3"
+    }
+  ]
+}

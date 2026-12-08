@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": "minecraft:air",
+        "weight": 20
+      },
+      {
+        "data": "minecraft:oxeye_daisy",
+        "weight": 15
+      },
+      {
+        "data": "sengoku:mossy_cobblestone_lantern",
+        "weight": 3
+      },
+      {
+        "data": {
+          "id": "sengoku:mossy_cobblestone_lantern",
+          "properties": {
+            "lit": "true"
+          }
+        },
+        "weight": 1
+      },
+      {
+        "data": "minecraft:short_grass",
+        "weight": 180
+      },
+      {
+        "data": {
+          "id": "minecraft:tall_grass",
+          "properties": {
+            "half": "lower"
+          }
+        },
+        "weight": 30
+      },
+      {
+        "weight": 20,
+        "data": "minecraft:air"
+      }
+    ]
+  }
+}

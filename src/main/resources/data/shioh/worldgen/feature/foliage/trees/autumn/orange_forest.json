@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:random_selector",
+  "default": {
+    "feature": "shioh:foliage/trees/autumn/orange_tree",
+    "placement": []
+  },
+  "features": [
+    {
+      "chance": 0.05,
+      "feature": "minecraft:fancy_oak_checked"
+    },
+    {
+      "chance": 0.15,
+      "feature": "minecraft:jungle_bush"
+    },
+    {
+      "chance": 0.15,
+      "feature": "shioh:foliage/trees/autumn/orange_tree2"
+    },
+    {
+      "chance": 0.1,
+      "feature": "shioh:foliage/trees/autumn/orange_tree3"
+    }
+  ]
+}

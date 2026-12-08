@@ -1,0 +1,173 @@
+{
+  "temperature": 0.5,
+  "downfall": 0.0,
+  "has_precipitation": false,
+  "effects": {
+    "water_color": "#29b19a"
+  },
+  "carvers": [],
+  "features": [
+    [
+      "shioh:misc/deepslateboulders",
+      "shioh:terrain/end_terrain"
+    ],
+    [],
+    [],
+    [],
+    [
+      "minecraft:end_gateway_return"
+    ],
+    [],
+    [
+      "minecraft:ore_dirt",
+      "minecraft:ore_gravel",
+      "minecraft:ore_granite_upper",
+      "minecraft:ore_granite_lower",
+      "minecraft:ore_diorite_upper",
+      "minecraft:ore_diorite_lower",
+      "minecraft:ore_andesite_upper",
+      "minecraft:ore_andesite_lower",
+      "minecraft:ore_tuff",
+      "minecraft:ore_coal_upper",
+      "minecraft:ore_coal_lower",
+      "minecraft:ore_iron_upper",
+      "minecraft:ore_iron_middle",
+      "minecraft:ore_iron_small",
+      "minecraft:ore_gold",
+      "minecraft:ore_gold_lower",
+      "minecraft:ore_redstone",
+      "minecraft:ore_redstone_lower",
+      "minecraft:ore_diamond",
+      "minecraft:ore_diamond_large",
+      "minecraft:ore_diamond_buried",
+      "minecraft:ore_lapis",
+      "minecraft:ore_lapis_buried",
+      "shioh:terrain/ore_shikkui_big",
+      "minecraft:ore_copper_large"
+    ],
+    [
+      "shioh:terrain/spring_water_end"
+    ],
+    [
+      "minecraft:chorus_plant",
+      "minecraft:glow_lichen",
+      "minecraft:patch_grass_normal",
+      "shioh:foliage/trees/secondary/trees_pine",
+      "shioh:foliage/grass/grass_end",
+      "shioh:foliage/trees/ryugu/trees_sakura",
+      "minecraft:flower_cherry",
+      "minecraft:trees_flower_forest",
+      "minecraft:patch_tall_grass_2",
+      "shioh:terrain/ryugu_vegetation",
+      "shioh:terrain/coral/patch_ceiling",
+      "shioh:terrain/coral/hanging_coral",
+      "minecraft:lush_caves_ceiling_vegetation",
+      "shioh:foliage/grass/grass_standard",
+      "minecraft:cave_vines",
+      "shioh:terrain/coral/warm_ocean_vegetation",
+      "minecraft:seagrass_warm",
+      "shioh:foliage/grass/seagrass_end",
+      "minecraft:sea_pickle",
+      "minecraft:seagrass_normal",
+      "minecraft:kelp_cold"
+    ],
+    []
+  ],
+  "attributes": {
+    "minecraft:gameplay/natural_mob_spawns": {
+      "modifier": "overlay",
+      "argument": {
+        "spawn_costs": {
+          "minecraft:enderman": {
+            "charge": 0.7,
+            "energy_budget": 0.6
+          },
+          "sengoku:ningyo": {
+            "charge": 1,
+            "energy_budget": 0.9
+          },
+          "sengoku:kamiike_hime": {
+            "charge": 1,
+            "energy_budget": 0.9
+          },
+          "sengoku:umi_nyobo": {
+            "charge": 0.7,
+            "energy_budget": 0.5
+          },
+          "minecraft:sniffer": {
+            "charge": 0.7,
+            "energy_budget": 0.15
+          },
+          "minecraft:vex": {
+            "charge": 1,
+            "energy_budget": 0.9
+          }
+        },
+        "spawns_by_category": {
+          "ambient": [],
+          "axolotls": [],
+          "creature": [
+            {
+              "type": "minecraft:turtle",
+              "weight": 5,
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 2,
+                "max_inclusive": 5
+              }
+            },
+            {
+              "type": "minecraft:sniffer",
+              "weight": 3,
+              "count": 1
+            }
+          ],
+          "misc": [],
+          "monster": [
+            {
+              "type": "minecraft:enderman",
+              "weight": 5,
+              "count": 1
+            },
+            {
+              "type": "minecraft:vex",
+              "weight": 2,
+              "count": 1
+            }
+          ],
+          "underground_water_creature": [],
+          "water_ambient": [],
+          "water_creature": [
+            {
+              "type": "sengoku:kamiike_hime",
+              "weight": 1,
+              "count": 1
+            }
+          ]
+        }
+      }
+    },
+    "minecraft:visual/fog_color": "#e4ddd1",
+    "minecraft:visual/sky_color": "#d5bfa8",
+    "minecraft:visual/water_fog_color": "#14564a",
+    "minecraft:audio/ambient_sounds": {
+      "mood": {
+        "sound": "minecraft:ambient.underwater.loop.additions.ultra_rare",
+        "tick_delay": 6000,
+        "block_search_extent": 8,
+        "offset": 2
+      }
+    },
+    "minecraft:visual/ambient_particles": {
+      "modifier": "append",
+      "argument": [
+        {
+          "particle": {
+            "type": "minecraft:cherry_leaves"
+          },
+          "probability": 0.005
+        }
+      ]
+    }
+  }
+}

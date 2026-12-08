@@ -1,0 +1,175 @@
+package com.shioh.sengoku.entity.ai;
+
+import net.minecraft.world.entity.EntityTypes;
+
+
+import com.shioh.sengoku.config.SengokuConfig;
+import java.util.ArrayList;
+import java.util.List;
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.BlockPos.MutableBlockPos;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.Mob;
+import net.minecraft.world.entity.EntitySpawnReason;
+import net.minecraft.world.entity.monster.Enderman;
+import net.minecraft.world.level.CustomSpawner;
+import net.minecraft.world.level.gamerules.GameRules;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.levelgen.Heightmap.Types;
+import net.minecraft.world.phys.AABB;
+
+public class KuchisakaOnnaPatrolSpawner implements CustomSpawner {
+   public static final KuchisakaOnnaPatrolSpawner INSTANCE = new KuchisakaOnnaPatrolSpawner();
+   private int nextTick;
+   private long spawnCooldownExpiry = 0L;
+   private final List<KuchisakaOnnaPatrolSpawner.SpawnRecord> recentSpawns = new ArrayList<>();
+   private static final int MIN_SPAWN_DISTANCE = 150;
+   private static final long SPAWN_RECORD_LIFETIME = 6000L;
+
+   public void tick(ServerLevel level, boolean spawnHostiles) {
+      this.tick(level, spawnHostiles, false);
+   }
+
+   public int tick(ServerLevel level, boolean spawnHostiles, boolean spawnPassives) {
+      if (!spawnHostiles) {
+         return 0;
+      }
+
+      if (!level.getGameRules().get(GameRules.SPAWN_PATROLS)) {
+         return 0;
+      }
+
+      RandomSource random = level.random;
+      this.nextTick--;
+      if (this.nextTick > 0) {
+         return 0;
+      }
+
+      SengokuConfig config = SengokuConfig.getInstance();
+      this.nextTick = config.kuchisakaOnnaCheckInterval;
+      long currentTime = level.getGameTime();
+      if (currentTime < this.spawnCooldownExpiry) {
+         return 0;
+      }
+
+      this.recentSpawns.removeIf(record -> currentTime - record.time > 6000L);
+      long dayTime = level.getDefaultClockTime() % 24000L;
+      if (dayTime >= 13000L && dayTime <= 23000L) {
+         if (random.nextFloat() > config.kuchisakaOnnaSpawnChance) {
+            return 0;
+         }
+
+         int playerCount = level.players().size();
+         if (playerCount < 1) {
+            return 0;
+         }
+
+         ServerPlayer player = (ServerPlayer)level.players().get(random.nextInt(playerCount));
+         if (player.isSpectator()) {
+            return 0;
+         }
+
+         try {
+            AABB playerBox = player.getBoundingBox().inflate(256.0);
+            List<Enderman> endermenNearby = level.getEntitiesOfClass(Enderman.class, playerBox, e -> e.isAlive());
+            if (!endermenNearby.isEmpty()) {
+               return 0;
+            }
+         } catch (Throwable var18) {
+         }
+
+         int spawnDistance = (20 + random.nextInt(29)) * (random.nextBoolean() ? -1 : 1);
+         MutableBlockPos spawnPos = player.blockPosition().mutable().move(spawnDistance, 0, spawnDistance);
+         spawnPos.setY(level.getHeight(Types.MOTION_BLOCKING_NO_LEAVES, spawnPos.getX(), spawnPos.getZ()));
+         if (!level.isLoaded(spawnPos)) {
+            return 0;
+         }
+
+         BlockPos immutablePos = spawnPos.immutable();
+
+         for (KuchisakaOnnaPatrolSpawner.SpawnRecord record : this.recentSpawns) {
+            if (record.pos.distSqr(immutablePos) < 22500.0) {
+               return 0;
+            }
+         }
+
+         BlockState spawnBlock = level.getBlockState(spawnPos);
+         if (!spawnBlock.isAir() && !spawnBlock.canBeReplaced()) {
+            return 0;
+         }
+
+         BlockState blockBelow = level.getBlockState(spawnPos.below());
+         if (!this.isValidSpawnBlock(blockBelow)) {
+            return 0;
+         }
+
+         if (random.nextDouble() >= 0.1) {
+            return 0;
+         }
+
+         int spawned = this.spawnPatrol(level, spawnPos, random);
+         if (spawned > 0) {
+            this.recentSpawns.add(new KuchisakaOnnaPatrolSpawner.SpawnRecord(immutablePos, currentTime));
+            this.spawnCooldownExpiry = currentTime + config.kuchisakaOnnaCheckInterval;
+         }
+
+         return spawned;
+      } else {
+         return 0;
+      }
+   }
+
+   public int forceSpawnPatrol(ServerLevel level, BlockPos pos, RandomSource random) {
+      return this.spawnPatrol(level, pos, random);
+   }
+
+   private int spawnPatrol(ServerLevel level, BlockPos pos, RandomSource random) {
+      int spawned = 0;
+      int surfaceY = level.getHeight(Types.MOTION_BLOCKING_NO_LEAVES, pos.getX(), pos.getZ());
+      BlockPos spawnPos = new BlockPos(pos.getX(), surfaceY, pos.getZ());
+      if (this.spawnLeader(level, spawnPos, random)) {
+         spawned++;
+      }
+
+      return spawned;
+   }
+
+   private boolean spawnLeader(ServerLevel level, BlockPos pos, RandomSource random) {
+      EntityType<?> entityType = EntityTypes.ENDERMAN;
+      if (entityType.create(level, EntitySpawnReason.PATROL) instanceof Mob leader) {
+         leader.snapTo(pos.getX() + 0.5, pos.getY(), pos.getZ() + 0.5, random.nextFloat() * 360.0F, 0.0F);
+         leader.finalizeSpawn(level, level.getCurrentDifficultyAt(pos), EntitySpawnReason.PATROL, null);
+         level.addFreshEntity(leader);
+         leader.addTag("sengoku_patrol");
+         return true;
+      } else {
+         return false;
+      }
+   }
+
+   private boolean isValidSpawnBlock(BlockState state) {
+      return state.is(Blocks.DIRT)
+         || state.is(Blocks.GRASS_BLOCK)
+         || state.is(Blocks.COARSE_DIRT)
+         || state.is(Blocks.SAND)
+         || state.is(Blocks.GRAVEL)
+         || state.is(Blocks.ROOTED_DIRT)
+         || state.is(Blocks.PODZOL)
+         || state.is(Blocks.SNOW)
+         || state.is(Blocks.SNOW_BLOCK);
+   }
+
+   private static class SpawnRecord {
+      final BlockPos pos;
+      final long time;
+
+      SpawnRecord(BlockPos pos, long time) {
+         this.pos = pos;
+         this.time = time;
+      }
+   }
+}

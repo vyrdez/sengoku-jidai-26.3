@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:block_pile",
+  "state_provider": {
+    "id": "minecraft:stone"
+  },
+  "cannot_replace": "#minecraft:boulder_cannot_replace"
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:lake",
+  "barrier": {
+    "id": "minecraft:calcite"
+  },
+  "fluid": {
+    "id": "minecraft:white_concrete_powder"
+  },
+  "can_place_feature": {
+    "type": "minecraft:true"
+  },
+  "can_replace_with_air_or_fluid": {
+    "type": "minecraft:true"
+  },
+  "can_replace_with_barrier": {
+    "type": "minecraft:not",
+    "predicate": {
+      "type": "minecraft:true"
+    }
+  }
+}

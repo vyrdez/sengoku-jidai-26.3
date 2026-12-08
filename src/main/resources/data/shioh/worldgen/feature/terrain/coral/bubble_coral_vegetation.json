@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:bubble_coral",
+          "properties": {
+            "waterlogged": "false"
+          }
+        },
+        "weight": 40
+      },
+      {
+        "data": {
+          "id": "minecraft:bubble_coral_fan",
+          "properties": {
+            "waterlogged": "false"
+          }
+        },
+        "weight": 15
+      }
+    ]
+  }
+}

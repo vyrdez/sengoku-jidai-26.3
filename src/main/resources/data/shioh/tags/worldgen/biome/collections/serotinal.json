@@ -1,0 +1,11 @@
+{
+  "replace": true,
+  "values": [
+	"sengoku:serotinal_forest",
+	"sengoku:serotinal_plains",
+	"sengoku:serotinal_birch_forest",
+	"sengoku:serotinal_bamboo_forest",
+	"minecraft:sparse_jungle",
+	"minecraft:old_growth_pine_taiga"
+  ]
+}

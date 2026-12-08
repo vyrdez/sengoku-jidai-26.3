@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:add",
+  "left": {
+    "type": "minecraft:noise",
+    "noise": "shioh:ryugu/island/ring4",
+    "xz_scale": 2,
+    "y_scale": 2
+  },
+  "right": {
+    "type": "minecraft:mul",
+    "right": -1,
+    "left": {
+      "type": "minecraft:noise",
+      "noise": "shioh:ryugu/island/ring4",
+      "xz_scale": 1.875,
+      "y_scale": 1.875
+    }
+  }
+}

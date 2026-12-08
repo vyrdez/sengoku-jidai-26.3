@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "shioh:wasteland_pagoda",
+      "weight": 9
+    },
+    {
+      "structure": "minecraft:village_desert",
+      "weight": 15
+    }
+  ],
+  "placement": {
+	"exclusion_zone": {
+    "other_set": "minecraft:villages",
+    "chunk_count": 9
+    },
+    "salt": 720,
+    "spacing": 15,
+    "separation": 7,
+    "type": "minecraft:random_spread"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "sengoku:kunai",
+    "minecraft:cornflower"
+  ],
+  "result": {
+    "id": "sengoku:weakness_kunai",
+    "count": 1
+  }
+}

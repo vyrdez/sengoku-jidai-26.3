@@ -1,0 +1,33 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:snowy_plains",
+    "minecraft:plains",
+    "minecraft:windswept_savanna",
+    "minecraft:snowy_beach",
+    "minecraft:savanna",
+    "minecraft:desert",
+    "minecraft:sunflower_plains",
+    "minecraft:sparse_jungle",
+    "minecraft:beach",
+    "minecraft:meadow",
+	"sengoku:serotinal_plains",
+	"sengoku:prevernal_meadow",
+    {
+      "id": "sengoku:kerria_field",
+      "required": false
+    },
+    {
+      "id": "sengoku:lily_field",
+      "required": false
+    },
+    {
+      "id": "sengoku:spider_lily_field",
+      "required": false
+    },
+    {
+      "id": "sengoku:rose_field",
+      "required": false
+    }
+  ]
+}

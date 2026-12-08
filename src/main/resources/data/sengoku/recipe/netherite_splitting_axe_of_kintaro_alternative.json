@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:netherite_upgrade_smithing_template",
+  "base": "sengoku:splitting_axe_of_kintaro",
+  "addition": "minecraft:netherite_ingot",
+  "result": {
+    "id": "sengoku:netherite_splitting_axe_of_kintaro"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:random_boolean_selector",
+  "feature_false": {
+    "feature": "shioh:terrain/crystal_pool",
+    "placement": []
+  },
+  "feature_true": {
+    "feature": "shioh:terrain/crystal_nopool",
+    "placement": []
+  }
+}

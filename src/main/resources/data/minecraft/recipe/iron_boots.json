@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "sengoku:tamahagane_ingot",
+  "base": "minecraft:chainmail_boots",
+  "result": {
+    "count": 1,
+    "id": "minecraft:iron_boots"
+  },
+  "template": "sengoku:tamahagane_upgrade_smithing_template"
+}

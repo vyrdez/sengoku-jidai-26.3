@@ -1,0 +1,25 @@
+{
+  "type": "sengoku:random_patch",
+  "tries": 48,
+  "xz_spread": 3,
+  "y_spread": 3,
+  "feature": {
+    "feature": "shioh:foliage/trees/bamboo/thin_jungle_bamboo",
+    "placement": [
+      {
+        "type": "minecraft:block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:would_survive",
+          "state": "minecraft:bamboo_sapling"
+        }
+      },
+      {
+        "type": "minecraft:block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:matching_blocks",
+          "blocks": "minecraft:air"
+        }
+      }
+    ]
+  }
+}

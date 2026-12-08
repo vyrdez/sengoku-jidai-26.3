@@ -1,0 +1,142 @@
+{
+  "feature": {
+    "type": "minecraft:disk",
+    "state_provider": {
+      "fallback": {
+        "type": "minecraft:weighted",
+        "entries": [
+          {
+            "weight": 1,
+            "data": {
+              "id": "minecraft:magma_block"
+            }
+          },
+          {
+            "weight": 5,
+            "data": {
+              "id": "minecraft:lava",
+              "properties": {
+                "level": "0"
+              }
+            }
+          }
+        ]
+      },
+      "rules": [
+        {
+          "if_true": {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:all_of",
+              "predicates": [
+                {
+                  "type": "minecraft:matching_blocks",
+                  "offset": [
+                    1,
+                    0,
+                    0
+                  ],
+                  "blocks": [
+                    "minecraft:blackstone",
+                    "minecraft:lava",
+                    "minecraft:magma_block"
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "offset": [
+                    -1,
+                    0,
+                    0
+                  ],
+                  "blocks": [
+                    "minecraft:blackstone",
+                    "minecraft:lava",
+                    "minecraft:magma_block"
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "offset": [
+                    0,
+                    0,
+                    1
+                  ],
+                  "blocks": [
+                    "minecraft:blackstone",
+                    "minecraft:lava",
+                    "minecraft:magma_block"
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "offset": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "blocks": [
+                    "minecraft:blackstone",
+                    "minecraft:lava",
+                    "minecraft:magma_block"
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "offset": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "blocks": "minecraft:blackstone"
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "offset": [
+                    0,
+                    1,
+                    0
+                  ],
+                  "blocks": "minecraft:air"
+                }
+              ]
+            }
+          },
+          "then": {
+            "id": "minecraft:blackstone"
+          }
+        }
+      ],
+      "type": "minecraft:rule_based"
+    },
+    "target": {
+      "type": "minecraft:matching_blocks",
+      "blocks": "minecraft:blackstone"
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 2,
+      "max_inclusive": 5
+    },
+    "half_height": 1
+  },
+  "placement": [
+    {
+      "type": "minecraft:noise_based_count",
+      "noise_to_count_ratio": 1,
+      "noise_factor": 20,
+      "noise_offset": 0
+    },
+    {
+      "type": "minecraft:count",
+      "count": 6
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR"
+    }
+  ]
+}

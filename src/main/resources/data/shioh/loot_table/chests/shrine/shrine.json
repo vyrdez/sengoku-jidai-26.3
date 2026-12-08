@@ -1,0 +1,125 @@
+{
+  "pools": [
+    {
+      "rolls": 6,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:emerald",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 6,
+              "max": 8,
+              "type": "minecraft:uniform"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": "minecraft:hay_block",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 32,
+              "max": 64,
+              "type": "minecraft:uniform"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": "minecraft:rabbit_foot",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 5,
+              "type": "minecraft:uniform"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": "minecraft:shulker_shell"
+        },
+        {
+          "type": "item",
+          "name": "sengoku:rice",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 5,
+              "type": "minecraft:uniform"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": "sengoku:stone_lantern",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 5,
+              "type": "minecraft:uniform"
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:book",
+          "modifier": {
+            "type": "minecraft:enchant_randomly"
+          }
+        },
+        {
+          "type": "item",
+          "name": "sengoku:tamahagane_ingot",
+          "weight": 1
+        },
+        {
+          "type": "item",
+          "name": "minecraft:golden_apple"
+        },
+        {
+          "type": "item",
+          "name": "minecraft:gold_ingot",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 3,
+              "max": 7,
+              "type": "minecraft:uniform"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": "minecraft:paper",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 3,
+              "max": 9,
+              "type": "minecraft:uniform"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": "minecraft:string",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 4,
+              "max": 12,
+              "type": "minecraft:uniform"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

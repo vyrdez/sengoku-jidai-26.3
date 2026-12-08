@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": "minecraft:leather",
+    "o": "minecraft:string"
+  },
+  "pattern": [
+    "   ",
+    "XXX",
+    " o "
+  ],
+  "result": {
+    "id": "minecraft:saddle"
+  },
+  "show_notification": true
+}

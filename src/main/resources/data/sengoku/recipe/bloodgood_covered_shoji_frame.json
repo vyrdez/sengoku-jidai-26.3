@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "shoji_frame",
+  "key": {
+    "S": "minecraft:crimson_trapdoor",
+    "#": "minecraft:glass_pane"
+  },
+  "pattern": [
+    "###",
+    "#S#",
+    "###"
+  ],
+  "result": {
+    "count": 8,
+    "id": "sengoku:bloodgood_covered_shoji_frame"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "sengoku:sando_hat",
+    "minecraft:white_dye"
+  ],
+  "result": {
+    "id": "sengoku:white_sando_hat",
+    "count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "meme",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "shioh:lanterns/nether_tori1",
+        "projection": "rigid",
+        "processors": "shioh:fortress_generic_degradation"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "shioh:lanterns/nether_tori2",
+        "projection": "rigid",
+        "processors": "shioh:fortress_generic_degradation"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "shioh:lanterns/nether_tori3",
+        "projection": "rigid",
+        "processors": "shioh:fortress_generic_degradation"
+      }
+    }
+  ]
+}

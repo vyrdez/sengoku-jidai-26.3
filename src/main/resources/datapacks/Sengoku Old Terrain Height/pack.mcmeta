@@ -1,0 +1,17 @@
+{
+  "pack": {
+    "description": [
+      {
+        "text": "Old Terrain",
+        "color": "#1eb2bc"
+      },
+      {
+        "text": " - Terrain from 2.1.0 ",
+        "color": "gray"
+      }
+    ],
+    "pack_format": 88,
+    "min_format": 82,
+    "max_format": 999
+  }
+}

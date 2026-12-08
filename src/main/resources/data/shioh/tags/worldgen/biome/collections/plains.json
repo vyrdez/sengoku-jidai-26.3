@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "#shioh:collections/grassy_fields",
+    "#shioh:collections/botanic_fields",
+    "minecraft:savanna",
+    "minecraft:plains",
+	"sengoku:serotinal_plains",
+	"sengoku:prevernal_meadow",
+    "minecraft:meadow"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "feature": {
+    "type": "minecraft:simple_random_selector",
+    "features": [
+      {
+        "feature": {
+          "type": "minecraft:netherrack_replace_blobs",
+          "state": {
+            "id": "minecraft:fire_coral_block"
+          },
+          "target": {
+            "id": "minecraft:end_stone"
+          },
+          "radius": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 7,
+            "max_inclusive": 10
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:netherrack_replace_blobs",
+          "state": {
+            "id": "minecraft:sandstone"
+          },
+          "target": {
+            "id": "minecraft:end_stone"
+          },
+          "radius": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 7,
+            "max_inclusive": 10
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:netherrack_replace_blobs",
+          "state": {
+            "id": "minecraft:granite"
+          },
+          "target": {
+            "id": "minecraft:end_stone"
+          },
+          "radius": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 7,
+            "max_inclusive": 10
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:netherrack_replace_blobs",
+          "state": {
+            "id": "minecraft:deepslate"
+          },
+          "target": {
+            "id": "minecraft:end_stone"
+          },
+          "radius": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 7,
+            "max_inclusive": 10
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:netherrack_replace_blobs",
+          "state": {
+            "id": "minecraft:end_stone"
+          },
+          "target": {
+            "id": "minecraft:fire_coral_block"
+          },
+          "radius": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 7,
+            "max_inclusive": 10
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:netherrack_replace_blobs",
+          "state": {
+            "id": "minecraft:fire_coral_block"
+          },
+          "target": {
+            "id": "minecraft:mud"
+          },
+          "radius": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 7,
+            "max_inclusive": 10
+          }
+        },
+        "placement": []
+      }
+    ]
+  },
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 10
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:count",
+      "count": 3
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "absolute": 100
+      }
+    }
+  ]
+}

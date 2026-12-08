@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "golden_kanabo",
+  "pattern": [
+    " # ",
+    " # ",
+    " / "
+  ],
+  "key": {
+    "#": "minecraft:gold_ingot",
+    "/": "#minecraft:logs"
+  },
+  "result": {
+    "id": "sengoku:golden_kanabo",
+    "count": 1
+  }
+}

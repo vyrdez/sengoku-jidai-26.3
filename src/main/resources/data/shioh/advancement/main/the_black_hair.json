@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "sengoku:black_pine_shoji_frame"
+    },
+    "title": {
+      "translate": "sengoku.advancements.the_black_hair.title"
+    },
+    "description": {
+      "translate": "sengoku.advancements.the_black_hair.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "shioh:main/fallen_clan",
+  "criteria": {
+    "shioh:buried_palace": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "shioh:buried_palace"
+            }
+          }
+        }
+      }
+    }
+  },
+  "sends_telemetry_event": false
+}

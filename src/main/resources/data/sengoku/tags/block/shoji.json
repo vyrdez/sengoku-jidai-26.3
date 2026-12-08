@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "#sengoku:shoji_doors",
+	"#sengoku:shoji_frames",
+	"#sengoku:shoji_panels",
+	"#minecraft:wooden_trapdoors",
+	"#minecraft:wooden_doors",
+	"minecraft:glass",
+	"minecraft:glass_pane"
+  ]
+}

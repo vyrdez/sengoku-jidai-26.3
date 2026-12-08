@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:evoker",
+    "minecraft:pillager",
+    "minecraft:vindicator",
+    "minecraft:illusioner",
+    "sengoku:bandit"
+  ]
+}

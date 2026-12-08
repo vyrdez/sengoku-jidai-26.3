@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:random_selector",
+  "default": {
+    "feature": "minecraft:oak_bees_0002",
+    "placement": [
+      {
+        "type": "minecraft:block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:would_survive",
+          "state": "minecraft:oak_sapling"
+        }
+      }
+    ]
+  },
+  "features": [
+    {
+      "chance": 0.2,
+      "feature": "minecraft:birch_bees_0002"
+    },
+    {
+      "chance": 0.1,
+      "feature": {
+        "feature": "minecraft:fancy_oak_bees_0002",
+        "placement": [
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:would_survive",
+              "state": "minecraft:oak_sapling"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

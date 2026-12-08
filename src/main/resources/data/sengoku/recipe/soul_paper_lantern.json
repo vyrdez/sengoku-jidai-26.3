@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "minecraft:soul_torch",
+    "X": "minecraft:paper"
+  },
+  "pattern": [
+    " X ",
+    "X#X",
+    " X "
+  ],
+  "result": {
+    "count": 3,
+    "id": "sengoku:soul_paper_lantern"
+  },
+  "show_notification": true
+}

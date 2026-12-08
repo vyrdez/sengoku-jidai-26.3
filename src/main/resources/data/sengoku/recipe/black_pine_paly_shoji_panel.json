@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "paly_shoji_panel",
+  "key": {
+    "#": "minecraft:spruce_planks",
+    "S": "minecraft:stick",
+    "P": "minecraft:paper"
+  },
+  "pattern": [
+    "SPS",
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "sengoku:black_pine_paly_shoji_panel"
+  },
+  "show_notification": true
+}

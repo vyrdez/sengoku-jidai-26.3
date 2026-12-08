@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "paper",
+  "key": {
+    "#": "sengoku:rice",
+    "X": "minecraft:sugar_cane"
+  },
+  "pattern": [
+    "###",
+    "XXX",
+    "###"
+  ],
+  "result": {
+    "count": 9,
+    "id": "minecraft:paper"
+  },
+  "show_notification": true
+}

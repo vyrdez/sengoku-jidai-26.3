@@ -1,0 +1,149 @@
+{
+  "feature": "shioh:terrain/burnt_moss_patch",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 250
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "max_inclusive": {
+          "absolute": 256
+        },
+        "min_inclusive": {
+          "above_bottom": 0
+        }
+      }
+    },
+    {
+      "type": "minecraft:environment_scan",
+      "allowed_search_condition": {
+        "type": "minecraft:matching_blocks",
+        "blocks": "minecraft:air"
+      },
+      "direction_of_search": "down",
+      "max_steps": 12,
+      "target_condition": {
+        "type": "minecraft:solid"
+      }
+    },
+    {
+      "type": "minecraft:offset",
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    {
+      "type": "lithostitched:condition",
+      "condition": {
+        "type": "lithostitched:any_of",
+        "conditions": [
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              12,
+              0,
+              0
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/desolate"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              -12,
+              0,
+              0
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/desolate"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              0,
+              0,
+              12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/desolate"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              0,
+              0,
+              -12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/desolate"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              12,
+              0,
+              12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/desolate"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              12,
+              0,
+              -12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/desolate"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              -12,
+              0,
+              12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/desolate"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              -12,
+              0,
+              -12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/desolate"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

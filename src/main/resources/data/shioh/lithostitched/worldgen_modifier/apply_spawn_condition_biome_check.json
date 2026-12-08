@@ -1,0 +1,17 @@
+{
+  "type": "lithostitched:set_structure_spawn_condition",
+  "priority": 10,
+  "structures": "#minecraft:avoid_war",
+  "spawn_condition": {
+    "type": "lithostitched:grid",
+    "radius": 60,
+    "distance_between_points": 24,
+    "condition": {
+      "type": "lithostitched:in_biome",
+      "biomes": [
+        "minecraft:desert"
+      ]
+    },
+    "allowed_count": 0
+  }
+}

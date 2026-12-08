@@ -1,0 +1,9 @@
+{
+  "replace": true,
+  "values": [
+    "#shioh:collections/snowy_structures",
+	"sengoku:prevernal_meadow",
+	"minecraft:meadow",
+	"minecraft:mushroom_fields"
+  ]
+}

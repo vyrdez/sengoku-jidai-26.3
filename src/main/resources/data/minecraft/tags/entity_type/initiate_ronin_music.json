@@ -1,0 +1,10 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:pillager",
+  	"sengoku:bandit",
+    "sengoku:kobayakawa_ashigaru",
+    "sengoku:satomi_ashigaru",
+    "sengoku:takeda_ashigaru"
+  ]
+}

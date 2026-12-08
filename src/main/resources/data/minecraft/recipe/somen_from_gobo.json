@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "rabbit_stew",
+  "ingredients": [
+    "minecraft:bread",
+    "minecraft:bowl",
+    "minecraft:potato",
+    "minecraft:egg"
+  ],
+  "result": {
+    "id": "minecraft:rabbit_stew"
+  }
+}

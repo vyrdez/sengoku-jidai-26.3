@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "checkered_shoji_door",
+  "key": {
+    "#": "minecraft:acacia_planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    " S",
+    "S ",
+    "##"
+  ],
+  "result": {
+    "count": 3,
+    "id": "sengoku:keyaki_checkered_shoji_door"
+  }
+}

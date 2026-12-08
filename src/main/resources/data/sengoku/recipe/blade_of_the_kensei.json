@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "sengoku:seigun_upgrade_smithing_template",
+  "base": "minecraft:diamond_sword",
+  "addition": "sengoku:broken_hilt_piece",
+  "result": {
+    "id": "sengoku:blade_of_the_kensei"
+  }
+}

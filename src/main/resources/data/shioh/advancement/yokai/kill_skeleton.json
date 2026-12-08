@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:skeleton_spawn_egg"
+    },
+    "title": {
+      "translate": "sengoku.advancements.kill_skeleton.title"
+    },
+    "description": {
+      "translate": "sengoku.advancements.kill_skeleton.description"
+    },
+    "frame": "task",
+    "hidden": true
+  },
+  "parent": "shioh:yokai/root",
+  "criteria": {
+    "giant_killed": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:skeleton"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 75
+  }
+}

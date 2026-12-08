@@ -1,0 +1,97 @@
+{
+  "carvers": [],
+  "downfall": 0,
+  "effects": {
+    "water_color": "#29b19a"
+  },
+  "features": [
+    [
+      "minecraft:end_spike"
+    ],
+    [],
+    [],
+    [
+      "shioh:terrain/coral/cup_coral_patches",
+      "shioh:terrain/coral/fire_coral_patches",
+      "shioh:foliage/grass/grass_end",
+      "shioh:foliage/grass/grass_standard",
+      "minecraft:flower_cherry",
+      "minecraft:flower_forest_flowers",
+      "minecraft:flower_plains",
+      "minecraft:patch_grass_plain",
+      "minecraft:brown_mushroom_normal",
+      "minecraft:red_mushroom_normal",
+      "minecraft:patch_sugar_cane",
+      "minecraft:patch_pumpkin",
+      "minecraft:warm_ocean_vegetation",
+      "minecraft:seagrass_warm",
+      "minecraft:sea_pickle",
+      "minecraft:seagrass_normal",
+      "minecraft:kelp_cold"
+    ],
+    [
+      "minecraft:end_platform"
+    ]
+  ],
+  "has_precipitation": false,
+  "temperature": 0.5,
+  "attributes": {
+    "minecraft:gameplay/natural_mob_spawns": {
+      "modifier": "overlay",
+      "argument": {
+        "spawn_costs": {
+          "sengoku:kamiike_hime": {
+            "charge": 4.7,
+            "energy_budget": 1
+          },
+          "sengoku:ningyo": {
+            "charge": 4.7,
+            "energy_budget": 1
+          },
+          "minecraft:enderman": {
+            "charge": 2,
+            "energy_budget": 0.5
+          }
+        },
+        "spawns_by_category": {
+          "ambient": [],
+          "axolotls": [],
+          "creature": [],
+          "misc": [],
+          "monster": [
+            {
+              "type": "minecraft:enderman",
+              "weight": 10,
+              "count": 1
+            }
+          ],
+          "underground_water_creature": [],
+          "water_ambient": [],
+          "water_creature": []
+        }
+      }
+    },
+    "minecraft:visual/fog_color": "#e4ddd1",
+    "minecraft:visual/sky_color": "#d5bfa8",
+    "minecraft:visual/water_fog_color": "#14564a",
+    "minecraft:audio/ambient_sounds": {
+      "mood": {
+        "block_search_extent": 8,
+        "offset": 2,
+        "sound": "minecraft:ambient.underwater.loop.additions.ultra_rare",
+        "tick_delay": 6000
+      }
+    },
+    "minecraft:visual/ambient_particles": {
+      "modifier": "append",
+      "argument": [
+        {
+          "particle": {
+            "type": "minecraft:underwater"
+          },
+          "probability": 0.025
+        }
+      ]
+    }
+  }
+}

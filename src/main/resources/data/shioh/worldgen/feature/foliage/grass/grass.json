@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:block_column",
+  "direction": "up",
+  "allowed_placement": {
+    "type": "minecraft:all_of",
+    "predicates": [
+      {
+        "type": "minecraft:true"
+      },
+      {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:matching_blocks",
+          "offset": [
+            0,
+            -1,
+            0
+          ],
+          "blocks": [
+            "minecraft:muddy_mangrove_roots",
+            "minecraft:farmland"
+          ]
+        }
+      }
+    ]
+  },
+  "prioritize_tip": true,
+  "layers": [
+    {
+      "height": 1,
+      "provider": {
+        "id": "minecraft:short_grass"
+      }
+    }
+  ]
+}

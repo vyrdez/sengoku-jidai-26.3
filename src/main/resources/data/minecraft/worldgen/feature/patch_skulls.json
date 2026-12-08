@@ -1,0 +1,165 @@
+{
+  "type": "sengoku:random_patch",
+  "tries": 96,
+  "xz_spread": 7,
+  "y_spread": 3,
+  "feature": {
+    "feature": {
+      "type": "minecraft:simple_block",
+      "to_place": {
+        "type": "minecraft:weighted",
+        "entries": [
+          {
+            "weight": 1,
+            "data": {
+              "id": "minecraft:skeleton_skull",
+              "properties": {
+                "rotation": "4"
+              }
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "id": "minecraft:skeleton_skull",
+              "properties": {
+                "rotation": "2"
+              }
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "id": "minecraft:skeleton_skull",
+              "properties": {
+                "rotation": "3"
+              }
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "id": "minecraft:skeleton_skull",
+              "properties": {
+                "rotation": "1"
+              }
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "id": "minecraft:skeleton_skull",
+              "properties": {
+                "rotation": "5"
+              }
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "id": "minecraft:skeleton_skull",
+              "properties": {
+                "rotation": "6"
+              }
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "id": "minecraft:skeleton_skull",
+              "properties": {
+                "rotation": "7"
+              }
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "id": "minecraft:skeleton_skull",
+              "properties": {
+                "rotation": "8"
+              }
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "id": "minecraft:skeleton_skull",
+              "properties": {
+                "rotation": "9"
+              }
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "id": "minecraft:skeleton_skull",
+              "properties": {
+                "rotation": "10"
+              }
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "id": "minecraft:skeleton_skull",
+              "properties": {
+                "rotation": "11"
+              }
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "id": "minecraft:skeleton_skull",
+              "properties": {
+                "rotation": "12"
+              }
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "id": "minecraft:skeleton_skull",
+              "properties": {
+                "rotation": "13"
+              }
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "id": "minecraft:skeleton_skull",
+              "properties": {
+                "rotation": "14"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "placement": [
+      {
+        "type": "minecraft:block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:all_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                0,
+                -1,
+                0
+              ],
+              "blocks": "minecraft:netherrack"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

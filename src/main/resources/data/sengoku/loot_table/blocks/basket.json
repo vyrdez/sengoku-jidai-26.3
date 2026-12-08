@@ -1,0 +1,57 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "modifier": [
+            {
+              "add": false,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "sengoku:basket",
+                "state": {
+                  "count": "2"
+                }
+              },
+              "count": 2.0,
+              "type": "minecraft:set_count"
+            },
+            {
+              "add": false,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "sengoku:basket",
+                "state": {
+                  "count": "3"
+                }
+              },
+              "count": 3.0,
+              "type": "minecraft:set_count"
+            },
+            {
+              "add": false,
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "sengoku:basket",
+                "state": {
+                  "count": "4"
+                }
+              },
+              "count": 4.0,
+              "type": "minecraft:set_count"
+            },
+            {
+              "type": "minecraft:explosion_decay"
+            }
+          ],
+          "name": "sengoku:basket"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "sengoku:blocks/basket"
+}

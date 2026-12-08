@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:add",
+  "left": {
+    "type": "minecraft:mul",
+    "left": 0.16666666666666666,
+    "right": {
+      "type": "minecraft:add",
+      "left": {
+        "type": "minecraft:add",
+        "left": "shioh:ryugu/void/ring1_sync",
+        "right": {
+          "type": "minecraft:add",
+          "left": "shioh:ryugu/void/ring2_sync",
+          "right": "shioh:ryugu/void/ring3_sync"
+        }
+      },
+      "right": {
+        "type": "minecraft:add",
+        "left": "shioh:ryugu/void/ring4_sync",
+        "right": {
+          "type": "minecraft:add",
+          "left": "shioh:ryugu/void/ring5_sync",
+          "right": "shioh:ryugu/void/ring6_sync"
+        }
+      }
+    }
+  },
+  "right": {
+    "type": "minecraft:mul",
+    "left": {
+      "type": "minecraft:noise",
+      "noise": "shioh:ryugu/void/ring1",
+      "xz_scale": 16,
+      "y_scale": 64
+    },
+    "right": 0.05
+  }
+}

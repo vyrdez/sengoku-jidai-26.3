@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:barrel",
+    "minecraft:crafting_table",
+    "minecraft:smithing_table",
+    "minecraft:anvil",
+    "minecraft:loom",
+    "minecraft:furnace",
+    "minecraft:blast_furnace",
+    "minecraft:smoker",
+    "minecraft:fletching_table",
+    "minecraft:stonecutter",
+    "minecraft:chiseled_bookshelf",
+    "minecraft:cauldron",
+    "sengoku:sake_barrel",
+    "sengoku:basket",
+	"#sengoku:tansu_cabinets"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "minecraft:desert_temple",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "shioh:temple/desert_temple1",
+        "projection": "rigid",
+        "processors": "shioh:house_generic_degradation"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "shioh:temple/desert_temple2",
+        "projection": "rigid",
+        "processors": "shioh:house_generic_degradation"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "shioh:temple/desert_temple3",
+        "projection": "rigid",
+        "processors": "shioh:house_generic_degradation"
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": "minecraft:stick",
+    "X": "#minecraft:stone_tool_materials"
+  },
+  "pattern": [
+    "XXX",
+    " # ",
+    " # "
+  ],
+  "result": {
+    "id": "minecraft:written_book",
+    "count": 1,
+    "components": {
+      "minecraft:written_book_content": {
+        "pages": [
+          "{\"text\":\"The tool progression system has been reworked. Vanilla \\\"Stone\\\" tools are now functionally Iron, and vanilla \\\"Iron\\\" tools are now Tamahagane. The new order is: Wood -> Iron -> Tamahagane -> and so on.\"}",
+          "{\"text\":\"Upgrading to Tamahagane works like the Vanilla Netherite upgrade - you'll need a smithing template and a Tamahagane Ingot at a smithing table.\"}",
+          "{\"text\":\"To make a Tamahagane Ingot, gather Iron Sand from riverbeds with an Iron Shovel, smelt it into Raw Tamahagane, and combine it with Iron Ingots.\"}",
+          "{\"text\":\"Don't try mining diamonds or other vanilla iron pickaxe required ores. Don't be fooled, the Iron Pickaxe in this mod is actually the Stone Pickaxe.\"}",
+          "[{\"text\":\"\"},{\"text\":\"https://youtu.be/3A3kzWhwfiM?si=i-q64uux6gguzAhC\",\"color\":\"blue\",\"underlined\":true,\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://youtu.be/3A3kzWhwfiM?si=i-q64uux6gguzAhC\"}},{\"text\":\". May this happen to someone no longer.\"}]"
+        ],
+        "title": "Intro to Tamahagane.",
+        "author": "qwik",
+        "generation": 0
+      }
+    }
+  }
+}

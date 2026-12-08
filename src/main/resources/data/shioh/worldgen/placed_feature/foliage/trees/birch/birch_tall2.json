@@ -1,0 +1,226 @@
+{
+  "feature": "shioh:foliage/trees/birch/birch_tall2",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": {
+        "type": "minecraft:weighted_list",
+        "distribution": [
+          {
+            "data": 10,
+            "weight": 9
+          },
+          {
+            "data": 11,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:any_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                2,
+                -1,
+                0
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                -2,
+                -1,
+                0
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                0,
+                -1,
+                2
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                0,
+                -1,
+                -2
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                3,
+                -1,
+                0
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                -3,
+                -1,
+                0
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                0,
+                -1,
+                3
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                0,
+                -1,
+                -3
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                2,
+                -1,
+                2
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                -2,
+                -1,
+                2
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                2,
+                -1,
+                -2
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                -2,
+                -1,
+                -2
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                1,
+                -1,
+                2
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                -1,
+                -1,
+                2
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                1,
+                -1,
+                -2
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                -1,
+                -1,
+                -2
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                2,
+                -1,
+                1
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                2,
+                -1,
+                -1
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                -2,
+                -1,
+                1
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                -2,
+                -1,
+                -1
+              ],
+              "blocks": "#minecraft:villager_blocks"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:surface_water_depth_filter",
+      "max_water_depth": 0
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR"
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

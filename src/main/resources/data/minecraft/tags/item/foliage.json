@@ -1,0 +1,23 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:short_grass",
+    "minecraft:fern",
+    "minecraft:lilac",
+    "minecraft:lily_of_the_valley",
+    "minecraft:peony",
+    "minecraft:blue_orchid",
+    "#minecraft:leaves",
+    "minecraft:tall_grass",
+    "minecraft:sunflower",
+    "minecraft:rose_bush",
+    "minecraft:vine",
+    "minecraft:glow_lichen",
+    "minecraft:lily_pad",
+    "minecraft:seagrass",
+    "minecraft:sea_pickle",
+    "minecraft:chorus_plant",
+    "minecraft:chorus_flower",
+    "minecraft:dried_kelp"
+  ]
+}

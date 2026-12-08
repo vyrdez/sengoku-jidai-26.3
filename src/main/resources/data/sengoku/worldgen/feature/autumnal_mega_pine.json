@@ -1,0 +1,67 @@
+{
+  "type": "minecraft:tree",
+  "decorators": [
+    {
+      "type": "minecraft:alter_ground",
+      "provider": {
+        "type": "minecraft:rule_based",
+        "rules": [
+          {
+            "if_true": {
+              "type": "minecraft:matching_block_tag",
+              "tag": "minecraft:beneath_tree_podzol_replaceable"
+            },
+            "then": {
+              "id": "minecraft:podzol",
+              "properties": {
+                "snowy": "false"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "dirt_provider": {
+    "id": "minecraft:dirt"
+  },
+  "foliage_placer": {
+    "type": "minecraft:mega_pine_foliage_placer",
+    "crown_height": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 7,
+      "min_inclusive": 3
+    },
+    "offset": 0,
+    "radius": 0
+  },
+  "foliage_provider": {
+    "id": "sengoku:autumnal_black_pine_leaves",
+    "properties": {
+      "distance": "7",
+      "persistent": "false",
+      "waterlogged": "false"
+    }
+  },
+  "force_dirt": false,
+  "ignore_vines": false,
+  "minimum_size": {
+    "type": "minecraft:two_layers_feature_size",
+    "limit": 1,
+    "lower_size": 1,
+    "upper_size": 2
+  },
+  "trunk_placer": {
+    "type": "minecraft:giant_trunk_placer",
+    "base_height": 13,
+    "height_rand_a": 2,
+    "height_rand_b": 14
+  },
+  "trunk_provider": {
+    "id": "minecraft:spruce_log",
+    "properties": {
+      "axis": "y"
+    }
+  },
+  "below_trunk_provider": "minecraft:soil_beneath_tree"
+}

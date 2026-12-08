@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "thatch",
+  "key": {
+    "#": "#minecraft:foliage"
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "minecraft:hay_block"
+  },
+  "show_notification": true
+}

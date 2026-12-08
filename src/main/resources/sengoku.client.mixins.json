@@ -1,0 +1,35 @@
+{
+  "required": true,
+  "package": "com.shioh.sengoku.mixin.client",
+  "plugin": "com.shioh.sengoku.mixin.SengokuMixinConfigPlugin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "BlockEntityRenderersMixin",
+    "BossHealthOverlayAccessor",
+    "ClientPackFinderMixin",
+    "WarmWaterRenderingMixin",
+    "SpectralArrowSmokeMixin",
+    "EndDragonNoFogMixin",
+    "MistWeatherSkyMixin",
+    "EndDragonDarknessMixin",
+    "EndDragonBossEventMixin",
+    "BlazeSoulFireParticleMixin",
+    "DragonBreathOverlayMixin",
+    "VindicatorRendererMixin",
+    "IllusionerRendererMixin",
+    "BlazeNoFireOverlayMixin",
+    "FireballNoFireOverlayMixin",
+    "ExplosionSmokeParticlesMixin",
+    "PlayerRendererArmorHideMixin"
+    ,"PlayerRendererArmorLayerMixin"
+    ,"VindicatorAlwaysShowWeaponMixin"
+    ,"MistFogDistanceMixin"
+    ,"MistFogColorMixin"
+    ,"PlayerBlindnessCombatMixin"
+    ,"DistantHorizonsMistFogMixin"
+    ,"IllagerModelAccessor"
+  ],
+  "injectors": { 
+    "defaultRequire": 1
+  }
+}

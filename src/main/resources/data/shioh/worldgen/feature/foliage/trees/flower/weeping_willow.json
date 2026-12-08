@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "shioh:foliage/trees/flower/cedar",
+  "features": [
+    {
+      "chance": 0.2,
+      "feature": "minecraft:birch_bees_002"
+    },
+    {
+      "chance": 0.1,
+      "feature": "shioh:foliage/trees/flower/weeping_willow_tree"
+    }
+  ]
+}

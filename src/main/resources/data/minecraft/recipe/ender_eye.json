@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:ender_pearl",
+    "minecraft:ghast_tear",
+    "minecraft:echo_shard",
+    "minecraft:blaze_rod",
+    "minecraft:breeze_rod",
+    "minecraft:prismarine_crystals"
+  ],
+  "result": {
+    "id": "minecraft:ender_eye"
+  }
+}

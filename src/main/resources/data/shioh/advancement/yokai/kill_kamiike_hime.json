@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "sengoku:kamiike_hime_spawn_egg"
+    },
+    "title": {
+      "translate": "sengoku.advancements.kill_kamiike_hime.title"
+    },
+    "description": {
+      "translate": "sengoku.advancements.kill_kamiike_hime.description"
+    },
+    "frame": "task",
+    "hidden": true
+  },
+  "parent": "shioh:yokai/root",
+  "criteria": {
+    "zombie_horse_killed": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "sengoku:kamiike_hime"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 125
+  }
+}

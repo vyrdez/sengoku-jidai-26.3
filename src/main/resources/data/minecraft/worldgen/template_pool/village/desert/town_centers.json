@@ -1,0 +1,15 @@
+{
+  "name": "minecraft:village/desert/town_centers",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 50,
+      "element": {
+        "location": "minecraft:village/desert/town_centers/desert_meeting_point_1",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

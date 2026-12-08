@@ -1,0 +1,76 @@
+{
+  "type": "minecraft:tree",
+  "decorators": [],
+  "dirt_provider": {
+    "id": "minecraft:warped_hyphae",
+    "properties": {
+      "axis": "y"
+    }
+  },
+  "foliage_placer": {
+    "type": "minecraft:pine_foliage_placer",
+    "offset": 1,
+    "radius": 1,
+    "height": 1
+  },
+  "foliage_provider": {
+    "id": "minecraft:air"
+  },
+  "force_dirt": true,
+  "ignore_vines": true,
+  "minimum_size": {
+    "type": "minecraft:three_layers_feature_size",
+    "limit": 1,
+    "lower_size": 1,
+    "middle_size": 1,
+    "upper_limit": 1,
+    "upper_size": 2
+  },
+  "sapling_provider": {
+    "id": "minecraft:oak_sapling",
+    "properties": {
+      "stage": "0"
+    }
+  },
+  "root_placer": {
+    "type": "minecraft:mangrove_root_placer",
+    "root_provider": {
+      "id": "minecraft:warped_hyphae"
+    },
+    "trunk_offset_y": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 1,
+      "max_inclusive": 2
+    },
+    "mangrove_root_placement": {
+      "max_root_width": 4,
+      "max_root_length": 8,
+      "random_skew_chance": 0.5,
+      "can_grow_through": "#minecraft:mangrove_roots_can_grow_through",
+      "muddy_roots_in": [
+        "minecraft:soul_soil",
+        "minecraft:soul_sand",
+        "minecraft:netherrack"
+      ],
+      "muddy_roots_provider": {
+        "id": "minecraft:warped_hyphae",
+        "properties": {
+          "axis": "y"
+        }
+      }
+    }
+  },
+  "trunk_placer": {
+    "type": "minecraft:dark_oak_trunk_placer",
+    "base_height": 22,
+    "height_rand_a": 3,
+    "height_rand_b": 4
+  },
+  "trunk_provider": {
+    "id": "minecraft:warped_stem",
+    "properties": {
+      "axis": "y"
+    }
+  },
+  "below_trunk_provider": "minecraft:soil_beneath_tree"
+}

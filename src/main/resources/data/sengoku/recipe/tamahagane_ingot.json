@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "tamahagane_ingot",
+  "ingredients": [
+    "sengoku:raw_tamahagane",
+    "sengoku:raw_tamahagane",
+    "minecraft:iron_ingot",
+    "minecraft:iron_ingot",
+    "minecraft:iron_ingot",
+    "minecraft:iron_ingot"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sengoku:tamahagane_ingot"
+  }
+}

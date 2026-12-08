@@ -1,0 +1,12 @@
+{
+  "base_octave": -6,
+  "amplitude_modifiers": [
+    1.0,
+    1.2,
+    0.7,
+    1.6,
+    2.0
+  ],
+  "base_amplitude": 1.0,
+  "octave_count": 5
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:noise",
+  "noise": "shioh:hbridges/detailed",
+  "xz_scale": 1.0,
+  "y_scale": 0,
+  "shift_x": {
+    "type": "minecraft:mul",
+    "left": "shioh:hbridges/noiseshift/slopex",
+    "right": 100
+  },
+  "shift_y": 0,
+  "shift_z": {
+    "type": "minecraft:mul",
+    "left": "shioh:hbridges/noiseshift/slopez",
+    "right": 100
+  }
+}

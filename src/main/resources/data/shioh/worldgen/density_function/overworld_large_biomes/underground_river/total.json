@@ -1,0 +1,122 @@
+{
+  "type": "minecraft:add",
+  "left": {
+    "type": "minecraft:mul",
+    "left": {
+      "type": "minecraft:clamp",
+      "input": {
+        "type": "minecraft:interpolated",
+        "input": {
+          "type": "minecraft:mul",
+          "left": {
+            "type": "minecraft:mul",
+            "left": {
+              "type": "minecraft:mul",
+              "left": {
+                "type": "minecraft:clamp",
+                "input": {
+                  "type": "minecraft:add",
+                  "left": {
+                    "type": "minecraft:mul",
+                    "left": {
+                      "type": "minecraft:square",
+                      "input": {
+                        "type": "minecraft:abs",
+                        "input": {
+                          "type": "minecraft:add",
+                          "left": "minecraft:y",
+                          "right": -64
+                        }
+                      }
+                    },
+                    "right": -0.008
+                  },
+                  "right": 1
+                },
+                "min": 0,
+                "max": 1
+              },
+              "right": {
+                "type": "minecraft:add",
+                "left": {
+                  "type": "minecraft:mul",
+                  "left": {
+                    "type": "minecraft:square",
+                    "input": "shioh:overworld/ridges"
+                  },
+                  "right": -150
+                },
+                "right": 0.35
+              }
+            },
+            "right": "shioh:overworld/underground_river/pillar"
+          },
+          "right": {
+            "type": "minecraft:mul",
+            "left": {
+              "type": "minecraft:clamp",
+              "input": {
+                "type": "minecraft:add",
+                "left": {
+                  "type": "minecraft:mul",
+                  "left": {
+                    "type": "minecraft:abs",
+                    "input": {
+                      "type": "minecraft:mul",
+                      "left": {
+                        "type": "minecraft:cube",
+                        "input": "shioh:overworld/erosion"
+                      },
+                      "right": 28
+                    }
+                  },
+                  "right": -1
+                },
+                "right": 1
+              },
+              "min": 0,
+              "max": 1
+            },
+            "right": {
+              "type": "minecraft:add",
+              "left": {
+                "type": "minecraft:mul",
+                "left": {
+                  "type": "minecraft:add",
+                  "left": {
+                    "type": "minecraft:mul",
+                    "left": {
+                      "type": "minecraft:abs",
+                      "input": {
+                        "type": "minecraft:add",
+                        "left": "shioh:overworld_large_biomes/continents",
+                        "right": 0.1
+                      }
+                    },
+                    "right": -1
+                  },
+                  "right": {
+                    "type": "minecraft:abs",
+                    "input": {
+                      "type": "minecraft:add",
+                      "left": "shioh:overworld_large_biomes/continents",
+                      "right": 0.2
+                    }
+                  }
+                },
+                "right": 5
+              },
+              "right": 0.5
+            }
+          }
+        },
+        "cell_size_xz": 4,
+        "cell_size_y": 8
+      },
+      "min": 0,
+      "max": 1
+    },
+    "right": -2
+  },
+  "right": 0.2
+}

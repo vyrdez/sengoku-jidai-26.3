@@ -1,0 +1,70 @@
+{
+  "type": "sengoku:random_patch",
+  "feature": {
+    "feature": {
+      "type": "minecraft:simple_block",
+      "to_place": {
+        "type": "minecraft:weighted",
+        "entries": [
+          {
+            "weight": 10,
+            "data": {
+              "id": "minecraft:cave_air"
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "id": "minecraft:dead_bush"
+            }
+          }
+        ]
+      }
+    },
+    "placement": [
+      {
+        "type": "minecraft:block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:all_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                0,
+                -1,
+                0
+              ],
+              "blocks": [
+                "minecraft:coarse_dirt",
+                "minecraft:mud",
+                "minecraft:podzol"
+              ]
+            },
+            {
+              "type": "minecraft:not",
+              "predicate": {
+                "type": "minecraft:matching_blocks",
+                "offset": [
+                  0,
+                  -1,
+                  0
+                ],
+                "blocks": [
+                  "minecraft:muddy_mangrove_roots",
+                  "minecraft:farmland"
+                ]
+              }
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": "minecraft:air"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "tries": 86,
+  "xz_spread": 5,
+  "y_spread": 3
+}

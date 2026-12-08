@@ -1,0 +1,17 @@
+{
+  "pack": {
+    "description": [
+      {
+        "text": "Sengoku Dev Biome Sorter",
+        "color": "#1eb2bc"
+      },
+      {
+        "text": " - For Dev purposes and those who deleted the dimensions file so they can use superflat worlds. ",
+        "color": "gray"
+      }
+    ],
+    "pack_format": 88,
+    "min_format": 82,
+    "max_format": 999
+  }
+}

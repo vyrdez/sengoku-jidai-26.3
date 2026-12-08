@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:dried_kelp",
+    "B": "minecraft:sugar",
+    "C": "minecraft:salmon",
+    "E": "sengoku:rice"
+  },
+  "pattern": [
+    "AAA",
+    "BCE",
+    "AAA"
+  ],
+  "result": {
+    "id": "minecraft:cake"
+  },
+  "show_notification": true
+}

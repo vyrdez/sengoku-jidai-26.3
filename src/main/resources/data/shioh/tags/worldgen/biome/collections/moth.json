@@ -1,0 +1,9 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:mushroom_fields",
+    "sengoku:caverns",
+	"#shioh:collections/swamp",
+	"#shioh:collections/summer"
+  ]
+}

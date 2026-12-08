@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "paly_shoji_door",
+  "key": {
+    "#": "minecraft:crimson_planks",
+    "S": "minecraft:stick",
+    "P": "minecraft:paper"
+  },
+  "pattern": [
+    "PS",
+    "PS",
+    "##"
+  ],
+  "result": {
+    "count": 3,
+    "id": "sengoku:bloodgood_paly_shoji_door"
+  }
+}

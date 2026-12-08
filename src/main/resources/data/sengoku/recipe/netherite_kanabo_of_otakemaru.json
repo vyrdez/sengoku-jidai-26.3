@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "sengoku:seigun_upgrade_smithing_template",
+  "base": "sengoku:netherite_kanabo",
+  "addition": "sengoku:broken_hilt_piece",
+  "result": {
+    "id": "sengoku:netherite_kanabo_of_otakemaru"
+  }
+}

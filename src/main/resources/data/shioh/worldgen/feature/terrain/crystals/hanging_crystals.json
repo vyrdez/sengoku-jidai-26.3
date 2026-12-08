@@ -1,0 +1,67 @@
+{
+  "type": "minecraft:block_column",
+  "direction": "down",
+  "allowed_placement": {
+    "type": "minecraft:matching_blocks",
+    "blocks": [
+      "minecraft:air"
+    ]
+  },
+  "prioritize_tip": true,
+  "layers": [
+    {
+      "height": {
+        "type": "minecraft:weighted_list",
+        "distribution": [
+          {
+            "weight": 1,
+            "data": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 3,
+              "max_inclusive": 4
+            }
+          },
+          {
+            "weight": 2,
+            "data": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 3
+            }
+          },
+          {
+            "weight": 4,
+            "data": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 2
+            }
+          }
+        ]
+      },
+      "provider": {
+        "type": "minecraft:weighted",
+        "entries": [
+          {
+            "weight": 1,
+            "data": "minecraft:budding_amethyst"
+          },
+          {
+            "weight": 3,
+            "data": "minecraft:amethyst_block"
+          }
+        ]
+      }
+    },
+    {
+      "height": 1,
+      "provider": {
+        "id": "minecraft:amethyst_cluster",
+        "properties": {
+          "waterlogged": "false",
+          "facing": "down"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:random_selector",
+  "default": {
+    "feature": "shioh:foliage/grass/patch_pampas_grass",
+    "placement": []
+  },
+  "features": [
+    {
+      "chance": 0.05,
+      "feature": "shioh:foliage/trees/aomori/weeping_willow_tree"
+    },
+    {
+      "chance": 0.15,
+      "feature": "minecraft:jungle_bush"
+    },
+    {
+      "chance": 0.7,
+      "feature": "shioh:foliage/trees/aomori/tree_wisteria"
+    }
+  ]
+}

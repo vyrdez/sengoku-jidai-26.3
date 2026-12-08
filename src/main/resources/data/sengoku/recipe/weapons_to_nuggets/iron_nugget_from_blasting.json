@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.1,
+  "ingredient": [
+    "sengoku:iron_tanto",
+    "sengoku:iron_tetsubo",
+    "sengoku:iron_kanabo",
+    "sengoku:iron_naginata",
+    "sengoku:iron_yari",
+    "sengoku:iron_odachi"
+  ],
+  "result": {
+    "id": "minecraft:iron_nugget",
+    "count": 1
+  }
+}

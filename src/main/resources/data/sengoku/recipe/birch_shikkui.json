@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "shikkui",
+  "key": {
+    "#": "minecraft:smooth_quartz",
+    "S": "minecraft:birch_planks"
+  },
+  "pattern": [
+    "###",
+    "#S#",
+    "###"
+  ],
+  "result": {
+    "count": 8,
+    "id": "sengoku:birch_shikkui"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:random_selector",
+  "default": {
+    "feature": "shioh:misc/stone_pillar",
+    "placement": []
+  },
+  "features": [
+    {
+      "chance": 0.63333334,
+      "feature": {
+        "feature": "shioh:misc/andesite_pillar",
+        "placement": []
+      }
+    }
+  ]
+}

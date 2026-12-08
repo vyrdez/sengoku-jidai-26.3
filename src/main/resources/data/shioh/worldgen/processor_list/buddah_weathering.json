@@ -1,0 +1,134 @@
+{
+  "processors": [
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:polished_deepslate",
+            "probability": 0.3
+          },
+          "output_state": {
+            "id": "minecraft:deepslate",
+            "properties": {
+              "axis": "y"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:polished_deepslate",
+            "probability": 0.1
+          },
+          "output_state": "minecraft:smooth_basalt"
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:smooth_basalt",
+            "probability": 0.0001
+          },
+          "output_state": "minecraft:air"
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:gilded_blackstone",
+            "probability": 0.5
+          },
+          "output_state": "minecraft:smooth_basalt"
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:smooth_basalt",
+            "probability": 0.01
+          },
+          "output_state": "minecraft:gilded_blackstone"
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:smooth_basalt",
+            "probability": 0.2
+          },
+          "output_state": "minecraft:deepslate_bricks"
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:smooth_basalt",
+            "probability": 0.03
+          },
+          "output_state": {
+            "id": "minecraft:deepslate",
+            "properties": {
+              "axis": "y"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:smooth_basalt",
+            "probability": 0.1
+          },
+          "output_state": {
+            "id": "minecraft:basalt",
+            "properties": {
+              "axis": "y"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:polished_blackstone",
+            "probability": 0.3
+          },
+          "output_state": "minecraft:smooth_basalt"
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:always_true"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:polished_deepslate_slab",
+            "probability": 0.3
+          },
+          "output_state": "minecraft:cobbled_deepslate_slab"
+        }
+      ]
+    }
+  ]
+}

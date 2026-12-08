@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:netherite_upgrade_smithing_template",
+  "base": "sengoku:odachi_of_the_shugodai",
+  "addition": "minecraft:netherite_ingot",
+  "result": {
+    "id": "sengoku:netherite_odachi_of_the_shugodai"
+  }
+}

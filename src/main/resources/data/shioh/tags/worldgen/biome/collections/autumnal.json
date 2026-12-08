@@ -1,0 +1,20 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:savanna",
+	"minecraft:savanna_plateau",
+	"minecraft:badlands",
+	"minecraft:wooded_badlands",
+	"minecraft:eroded_badlands",
+	"minecraft:warm_ocean",
+	"minecraft:old_growth_spruce_taiga",
+	"minecraft:old_growth_birch_forest",
+	"minecraft:mangrove_swamp",
+	"sengoku:ginkgo_forest",
+	"sengoku:rose_field",
+	"sengoku:hotsprings_autumnal",
+	"sengoku:autumnal_dark_forest",
+	"sengoku:autumnal_bamboo_forest",
+	"minecraft:eroded_badlands"
+  ]
+}

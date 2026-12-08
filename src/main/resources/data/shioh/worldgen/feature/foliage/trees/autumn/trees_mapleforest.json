@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:random_selector",
+  "default": {
+    "feature": "shioh:foliage/trees/autumn/tree_maple",
+    "placement": []
+  },
+  "features": [
+    {
+      "chance": 0.33333334,
+      "feature": {
+        "feature": "shioh:foliage/trees/autumn/tree_maple",
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.33333334,
+      "feature": {
+        "feature": "shioh:foliage/trees/autumn/orange_tree",
+        "placement": []
+      }
+    }
+  ]
+}

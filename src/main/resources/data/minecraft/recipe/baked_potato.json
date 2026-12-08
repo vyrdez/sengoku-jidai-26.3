@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "sengoku:rice",
+    "S": "minecraft:dried_kelp"
+  },
+  "pattern": [
+    "###",
+    "###",
+    "#S#"
+  ],
+  "result": {
+    "count": 8,
+    "id": "minecraft:baked_potato"
+  },
+  "show_notification": true
+}

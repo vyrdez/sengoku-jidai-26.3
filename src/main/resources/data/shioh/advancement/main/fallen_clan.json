@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_helmet"
+    },
+    "title": {
+      "translate": "sengoku.advancements.fallen_clan.title"
+    },
+    "description": {
+      "translate": "sengoku.advancements.fallen_clan.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "minecraft:adventure/kill_a_mob",
+  "criteria": {
+    "shioh:castle_ruin": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "shioh:castle_ruin"
+            }
+          }
+        }
+      }
+    }
+  },
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:disk",
+      "half_height": 2,
+      "radius": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 3,
+        "max_inclusive": 5
+      },
+      "state_provider": {
+        "fallback": {
+          "id": "minecraft:andesite"
+        },
+        "rules": [],
+        "type": "minecraft:rule_based"
+      },
+      "target": {
+        "type": "minecraft:matching_blocks",
+        "blocks": [
+          "minecraft:gravel",
+          "minecraft:sand",
+          "minecraft:dirt",
+          "minecraft:grass_block",
+          "minecraft:deepslate",
+          "minecraft:basalt"
+        ]
+      }
+    },
+    "placement": [
+      {
+        "type": "minecraft:block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:matching_fluids",
+          "fluids": "minecraft:water"
+        }
+      }
+    ]
+  }
+}

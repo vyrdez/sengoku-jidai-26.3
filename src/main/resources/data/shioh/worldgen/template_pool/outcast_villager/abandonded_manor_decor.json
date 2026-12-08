@@ -1,0 +1,96 @@
+{
+  "name": "meme",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "shioh:abandoned_manor",
+        "location": "shioh:outcast_villager/decor/abandoned_banner1"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "shioh:abandoned_manor",
+        "location": "shioh:outcast_villager/decor/abandoned_banner2"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "shioh:abandoned_manor",
+        "location": "shioh:outcast_villager/decor/abandoned_banner3"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "shioh:abandoned_manor",
+        "location": "shioh:outcast_villager/decor/abandoned_banner4"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "shioh:abandoned_manor",
+        "location": "shioh:outcast_villager/decor/abandoned_lantern1"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "shioh:abandoned_manor",
+        "location": "shioh:outcast_villager/decor/abandoned_wall1"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "shioh:abandoned_manor",
+        "location": "shioh:outcast_villager/decor/abandoned_wall2"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "shioh:abandoned_manor",
+        "location": "shioh:outcast_villager/decor/abandoned_wall3"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "shioh:abandoned_manor",
+        "location": "shioh:outcast_villager/decor/abandoned_koi_pond1"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "shioh:abandoned_manor",
+        "location": "shioh:outcast_villager/decor/abandoned_koi_pond2"
+      }
+    }
+  ]
+}

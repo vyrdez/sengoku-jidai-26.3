@@ -1,0 +1,163 @@
+{
+  "feature": {
+    "type": "minecraft:disk",
+    "state_provider": {
+      "fallback": {
+        "id": "minecraft:basalt"
+      },
+      "rules": [
+        {
+          "if_true": {
+            "type": "minecraft:matching_fluids",
+            "fluids": [
+              "minecraft:flowing_lava",
+              "minecraft:lava"
+            ]
+          },
+          "then": {
+            "id": "minecraft:basalt"
+          }
+        }
+      ],
+      "type": "minecraft:rule_based"
+    },
+    "half_height": 4,
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 8,
+      "max_inclusive": 8
+    },
+    "target": {
+      "type": "minecraft:matching_fluids",
+      "fluids": [
+        "minecraft:flowing_lava",
+        "minecraft:lava"
+      ]
+    }
+  },
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 48
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": {
+          "above_bottom": 0
+        },
+        "max_inclusive": {
+          "above_bottom": 64
+        }
+      }
+    },
+    {
+      "type": "lithostitched:condition",
+      "condition": {
+        "type": "lithostitched:any_of",
+        "conditions": [
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              12,
+              0,
+              0
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/buried_palace"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              -12,
+              0,
+              0
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/buried_palace"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              0,
+              0,
+              12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/buried_palace"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              0,
+              0,
+              -12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/buried_palace"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              12,
+              0,
+              12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/buried_palace"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              12,
+              0,
+              -12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/buried_palace"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              -12,
+              0,
+              12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/buried_palace"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              -12,
+              0,
+              -12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/buried_palace"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

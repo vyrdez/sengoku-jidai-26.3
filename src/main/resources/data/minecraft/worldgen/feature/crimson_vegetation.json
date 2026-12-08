@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": "minecraft:crimson_fungus",
+        "weight": 4
+      },
+      {
+        "data": "minecraft:dead_bush",
+        "weight": 7
+      },
+      {
+        "data": "minecraft:crimson_roots",
+        "weight": 25
+      },
+      {
+        "data": "minecraft:short_grass",
+        "weight": 40
+      },
+      {
+        "data": "minecraft:air",
+        "weight": 25
+      },
+      {
+        "data": "minecraft:fern",
+        "weight": 25
+      },
+      {
+        "data": {
+          "id": "minecraft:rose_bush",
+          "properties": {
+            "half": "lower"
+          }
+        },
+        "weight": 10
+      }
+    ]
+  }
+}

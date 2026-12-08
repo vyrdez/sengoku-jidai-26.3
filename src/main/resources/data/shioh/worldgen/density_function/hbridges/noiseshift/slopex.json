@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:add",
+  "left": "shioh:hbridges/noiseshift/base",
+  "right": {
+    "type": "minecraft:mul",
+    "left": -1,
+    "right": "shioh:hbridges/noiseshift/shiftx"
+  }
+}

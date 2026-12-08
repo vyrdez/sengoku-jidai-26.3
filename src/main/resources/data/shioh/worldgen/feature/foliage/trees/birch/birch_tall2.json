@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "shioh:foliage/trees/birch/ginkgo_birch",
+  "features": [
+    {
+      "chance": 0.5,
+      "feature": "shioh:foliage/trees/birch/keyaki_birch"
+    }
+  ]
+}

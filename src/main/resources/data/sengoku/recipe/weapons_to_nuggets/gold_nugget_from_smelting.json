@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": [
+    "sengoku:golden_tanto",
+    "sengoku:golden_tetsubo",
+    "sengoku:golden_kanabo",
+    "sengoku:golden_naginata",
+    "sengoku:golden_yari",
+    "sengoku:golden_odachi"
+  ],
+  "result": {
+    "id": "minecraft:gold_nugget",
+    "count": 1
+  }
+}

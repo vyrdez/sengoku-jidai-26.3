@@ -1,0 +1,64 @@
+{
+  "feature": {
+    "type": "minecraft:ore",
+    "size": 64,
+    "discard_chance_on_air_exposure": 0,
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:smooth_basalt"
+        },
+        "state": {
+          "id": "minecraft:deepslate",
+          "properties": {
+            "axis": "y"
+          }
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:block_match",
+          "block": "minecraft:blackstone"
+        },
+        "state": {
+          "id": "minecraft:deepslate",
+          "properties": {
+            "axis": "y"
+          }
+        }
+      },
+      {
+        "target": {
+          "predicate_type": "minecraft:blockstate_match",
+          "block_state": {
+            "id": "minecraft:blackstone_slab",
+            "properties": {
+              "type": "double",
+              "waterlogged": "false"
+            }
+          }
+        },
+        "state": {
+          "id": "minecraft:deepslate",
+          "properties": {
+            "axis": "y"
+          }
+        }
+      }
+    ]
+  },
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 100
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR_WG"
+    }
+  ]
+}

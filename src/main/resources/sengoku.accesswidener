@@ -1,0 +1,12 @@
+accessWidener	v1	official
+accessible	field	net/minecraft/world/entity/ai/village/poi/PoiTypes	BEDS	Ljava/util/Set;
+mutable	field	net/minecraft/world/entity/ai/village/poi/PoiTypes	BEDS	Ljava/util/Set;
+accessible	method	net/minecraft/world/entity/ai/village/poi/PoiTypes	registerBlockStates	(Lnet/minecraft/core/Holder;Ljava/util/Set;)V
+accessible	field	net/minecraft/world/entity/ai/village/poi/PoiTypes	TYPE_BY_STATE	Ljava/util/Map;
+mutable	field	net/minecraft/world/entity/ai/village/poi/PoiTypes	TYPE_BY_STATE	Ljava/util/Map;
+accessible	method	net/minecraft/world/entity/Entity	isAlliedTo	(Lnet/minecraft/world/entity/Entity;)Z
+extendable	method	net/minecraft/world/entity/Entity	isAlliedTo	(Lnet/minecraft/world/entity/Entity;)Z
+accessible	field	net/minecraft/world/level/Level	random	Lnet/minecraft/util/RandomSource;
+accessible	method	net/minecraft/world/entity/animal/equine/Horse	setVariant	(Lnet/minecraft/world/entity/animal/equine/Variant;)V
+accessible	method	net/minecraft/world/entity/animal/parrot/Parrot	setVariant	(Lnet/minecraft/world/entity/animal/parrot/Parrot$Variant;)V
+accessible	method	net/minecraft/core/Holder$Reference	bindValue	(Ljava/lang/Object;)V

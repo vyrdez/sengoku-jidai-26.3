@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "minecraft:clay_ball",
+    "W": "minecraft:red_sand"
+  },
+  "pattern": [
+    "#W",
+    "W#"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:quartz"
+  },
+  "show_notification": true
+}

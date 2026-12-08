@@ -1,0 +1,63 @@
+{
+  "type": "sengoku:flower",
+  "feature": {
+    "feature": {
+      "type": "minecraft:simple_block",
+      "to_place": {
+        "type": "minecraft:dual_noise",
+        "noise": {
+          "base_octave": -3,
+          "amplitude_modifiers": [
+            1.0
+          ],
+          "base_amplitude": 1.0,
+          "octave_count": 1
+        },
+        "scale": 1.0,
+        "seed": 2345,
+        "slow_noise": {
+          "base_octave": -10,
+          "amplitude_modifiers": [
+            1.0
+          ],
+          "base_amplitude": 1.0,
+          "octave_count": 1
+        },
+        "slow_scale": 1.0,
+        "states": [
+          {
+            "id": "minecraft:tall_grass",
+            "properties": {
+              "half": "lower"
+            }
+          },
+          {
+            "id": "minecraft:cornflower"
+          },
+          {
+            "id": "minecraft:allium"
+          },
+          {
+            "id": "minecraft:cornflower"
+          }
+        ],
+        "variety": [
+          1,
+          3
+        ]
+      }
+    },
+    "placement": [
+      {
+        "type": "minecraft:block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:matching_blocks",
+          "blocks": "minecraft:air"
+        }
+      }
+    ]
+  },
+  "tries": 96,
+  "xz_spread": 6,
+  "y_spread": 2
+}

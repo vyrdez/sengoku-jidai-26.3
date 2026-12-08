@@ -1,0 +1,103 @@
+{
+  "left": {
+    "input": {
+      "left": 0.64,
+      "right": {
+        "input": {
+          "input": {
+            "type": "minecraft:add",
+            "left": {
+              "type": "minecraft:mul",
+              "left": {
+                "type": "minecraft:gradient",
+                "from_coordinate": -8,
+                "to_coordinate": 28,
+                "from_value": 0,
+                "to_value": 1,
+                "axis": "y"
+              },
+              "right": {
+                "type": "minecraft:add",
+                "left": {
+                  "type": "minecraft:add",
+                  "left": {
+                    "type": "minecraft:mul",
+                    "left": {
+                      "type": "minecraft:gradient",
+                      "from_coordinate": 156,
+                      "to_coordinate": 192,
+                      "from_value": 1,
+                      "to_value": 0,
+                      "axis": "y"
+                    },
+                    "right": {
+                      "type": "minecraft:add",
+                      "left": {
+                        "max_exclusive": 1.5625,
+                        "when_in_range": {
+                          "left": {
+                            "type": "minecraft:max",
+                            "left": "shioh:yomi/sloped_cheese",
+                            "right": -64
+                          },
+                          "right": {
+                            "left": "shioh:swiss_cheese",
+                            "right": {
+                              "max_exclusive": 0.03,
+                              "when_in_range": -1000000,
+                              "when_out_of_range": "shioh:math/pillars",
+                              "input": "shioh:math/pillars",
+                              "min_inclusive": -1000000,
+                              "type": "minecraft:range_choice"
+                            },
+                            "type": "minecraft:max"
+                          },
+                          "type": "minecraft:min"
+                        },
+                        "when_out_of_range": {
+                          "left": "shioh:swiss_cheese",
+                          "right": {
+                            "max_exclusive": 0.03,
+                            "when_in_range": -1000000,
+                            "when_out_of_range": "shioh:math/pillars",
+                            "input": "shioh:math/pillars",
+                            "min_inclusive": -1000000,
+                            "type": "minecraft:range_choice"
+                          },
+                          "type": "minecraft:max"
+                        },
+                        "input": "shioh:yomi/sloped_cheese",
+                        "min_inclusive": -1000000,
+                        "type": "minecraft:range_choice"
+                      },
+                      "right": -0.9375
+                    }
+                  },
+                  "right": 0.9375
+                },
+                "right": -2.5
+              }
+            },
+            "right": 2.5
+          },
+          "type": "minecraft:blend_density"
+        },
+        "type": "minecraft:interpolated",
+        "cell_size_xz": 4,
+        "cell_size_y": 8
+      },
+      "type": "minecraft:mul"
+    },
+    "type": "minecraft:squeeze"
+  },
+  "right": {
+    "left": "shioh:web1",
+    "right": {
+      "left": "shioh:tunnels",
+      "right": "shioh:web2",
+      "type": "minecraft:min"
+    },
+    "type": "minecraft:min"
+  },
+  "type": "minecraft:min"
+}

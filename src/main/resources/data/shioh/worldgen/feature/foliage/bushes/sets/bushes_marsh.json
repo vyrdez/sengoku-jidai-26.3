@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "shioh:foliage/bushes/mangrove/bush_small",
+  "features": [
+    {
+      "chance": 0.03,
+      "feature": "shioh:foliage/bushes/mangrove/bush_small"
+    },
+    {
+      "chance": 0.21,
+      "feature": "shioh:foliage/bushes/mangrove/bush_medium"
+    },
+    {
+      "chance": 0.55,
+      "feature": "shioh:foliage/bushes/mangrove/bush_medium"
+    }
+  ]
+}

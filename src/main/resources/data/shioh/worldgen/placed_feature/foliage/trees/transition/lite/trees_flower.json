@@ -1,0 +1,332 @@
+{
+  "feature": "shioh:foliage/trees/flower/weeping_willow_tree",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": {
+        "type": "minecraft:weighted_list",
+        "distribution": [
+          {
+            "data": 0,
+            "weight": 9
+          },
+          {
+            "data": 1,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:surface_water_depth_filter",
+      "max_water_depth": 0
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE"
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_block_tag",
+        "offset": [
+          0,
+          -1,
+          0
+        ],
+        "tag": "minecraft:dirt"
+      }
+    },
+    {
+      "type": "lithostitched:condition",
+      "condition": {
+        "type": "lithostitched:grid",
+        "radius": 10,
+        "distance_between_points": 6,
+        "condition": {
+          "type": "lithostitched:in_biome",
+          "biomes": "#shioh:collections/winter_and_autumn"
+        },
+        "allowed_count": 0
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:all_of",
+        "predicates": [
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                0,
+                -1,
+                0
+              ],
+              "blocks": [
+                "minecraft:muddy_mangrove_roots",
+                "minecraft:farmland",
+                "minecraft:moss_block"
+              ]
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                10,
+                -1,
+                0
+              ],
+              "blocks": [
+                "minecraft:muddy_mangrove_roots",
+                "minecraft:farmland",
+                "minecraft:moss_block"
+              ]
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                -10,
+                -1,
+                0
+              ],
+              "blocks": [
+                "minecraft:muddy_mangrove_roots",
+                "minecraft:farmland",
+                "minecraft:moss_block"
+              ]
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                0,
+                -1,
+                10
+              ],
+              "blocks": [
+                "minecraft:muddy_mangrove_roots",
+                "minecraft:farmland",
+                "minecraft:moss_block"
+              ]
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                0,
+                -1,
+                -10
+              ],
+              "blocks": [
+                "minecraft:muddy_mangrove_roots",
+                "minecraft:farmland",
+                "minecraft:moss_block"
+              ]
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                10,
+                -1,
+                10
+              ],
+              "blocks": [
+                "minecraft:muddy_mangrove_roots",
+                "minecraft:farmland",
+                "minecraft:moss_block"
+              ]
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                10,
+                -1,
+                -10
+              ],
+              "blocks": [
+                "minecraft:muddy_mangrove_roots",
+                "minecraft:farmland",
+                "minecraft:moss_block"
+              ]
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                -10,
+                -1,
+                10
+              ],
+              "blocks": [
+                "minecraft:muddy_mangrove_roots",
+                "minecraft:farmland",
+                "minecraft:moss_block"
+              ]
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                -10,
+                -1,
+                -10
+              ],
+              "blocks": [
+                "minecraft:muddy_mangrove_roots",
+                "minecraft:farmland",
+                "minecraft:moss_block"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "lithostitched:condition",
+      "condition": {
+        "type": "lithostitched:any_of",
+        "conditions": [
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              12,
+              0,
+              0
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": [
+                "minecraft:flower_forest"
+              ]
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              -12,
+              0,
+              0
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": [
+                "minecraft:flower_forest"
+              ]
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              0,
+              0,
+              12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": [
+                "minecraft:flower_forest"
+              ]
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              0,
+              0,
+              -12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": [
+                "minecraft:flower_forest"
+              ]
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              12,
+              0,
+              12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": [
+                "minecraft:flower_forest"
+              ]
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              12,
+              0,
+              -12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": [
+                "minecraft:flower_forest"
+              ]
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              -12,
+              0,
+              12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": [
+                "minecraft:flower_forest"
+              ]
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              -12,
+              0,
+              -12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": [
+                "minecraft:flower_forest"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

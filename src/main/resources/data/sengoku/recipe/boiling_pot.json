@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "pot",
+  "pattern": [
+    " / ",
+    " # ",
+    " W "
+  ],
+  "key": {
+    "#": "minecraft:smoker",
+    "W": "minecraft:water_bucket",
+    "/": "minecraft:iron_chain"
+  },
+  "result": {
+    "id": "sengoku:boiling_pot",
+    "count": 1
+  }
+}

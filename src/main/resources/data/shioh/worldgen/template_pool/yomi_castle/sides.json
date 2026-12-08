@@ -1,0 +1,60 @@
+{
+  "name": "shioh:fortress_foundation_conect",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "shioh:yomi_castle/yomi_castle_frontgate1",
+        "projection": "rigid",
+        "processors": "shioh:fortress_generic_degradation"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "shioh:yomi_castle/yomi_castle_back1",
+        "projection": "rigid",
+        "processors": "shioh:fortress_generic_degradation"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "shioh:yomi_castle/yomi_castle_side1",
+        "projection": "rigid",
+        "processors": "shioh:fortress_generic_degradation"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "shioh:yomi_castle/yomi_castle_side2",
+        "projection": "rigid",
+        "processors": "shioh:fortress_generic_degradation"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "shioh:yomi_castle/yomi_castle_side2",
+        "projection": "rigid",
+        "processors": "shioh:fortress_generic_degradation"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "shioh:yomi_castle/yomi_castle_side_expand1",
+        "projection": "rigid",
+        "processors": "shioh:fortress_generic_degradation"
+      }
+    }
+  ]
+}

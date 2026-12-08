@@ -1,0 +1,54 @@
+{
+  "type": "minecraft:add",
+  "left": {
+    "type": "minecraft:add",
+    "left": "shioh:ryugu/density/density",
+    "right": 0
+  },
+  "right": {
+    "type": "minecraft:noise",
+    "noise": "shioh:ryugu/math/base_terrain",
+    "xz_scale": 0.5,
+    "y_scale": 0.675,
+    "shift_x": {
+      "type": "minecraft:mul",
+      "left": {
+        "type": "minecraft:mul",
+        "left": "shioh:ryugu/thing_i_stole_from_nullscape/global",
+        "right": "shioh:ryugu/thing_i_stole_from_nullscape/x"
+      },
+      "right": {
+        "type": "minecraft:noise",
+        "noise": "shioh:ryugu/math/shift_x",
+        "xz_scale": 0.167,
+        "y_scale": 0.5
+      }
+    },
+    "shift_y": {
+      "type": "minecraft:mul",
+      "left": "shioh:ryugu/malleability/flatness",
+      "right": {
+        "type": "minecraft:gradient",
+        "from_coordinate": 0,
+        "to_coordinate": 384,
+        "from_value": 0,
+        "to_value": 185,
+        "axis": "y"
+      }
+    },
+    "shift_z": {
+      "type": "minecraft:mul",
+      "left": {
+        "type": "minecraft:mul",
+        "left": "shioh:ryugu/thing_i_stole_from_nullscape/global",
+        "right": "shioh:ryugu/thing_i_stole_from_nullscape/z"
+      },
+      "right": {
+        "type": "minecraft:noise",
+        "noise": "shioh:ryugu/math/shift_z",
+        "xz_scale": 0.167,
+        "y_scale": 0.5
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:add",
+  "left": "shioh:overworld_large_biomes/continents",
+  "right": 0
+}

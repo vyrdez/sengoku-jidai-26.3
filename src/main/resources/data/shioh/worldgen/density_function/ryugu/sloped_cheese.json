@@ -1,0 +1,214 @@
+{
+  "left": {
+    "left": 4,
+    "right": {
+      "input": {
+        "left": {
+          "left": "shioh:ryugu/depth",
+          "right": {
+            "left": {
+              "input": {
+                "input": {
+                  "left": {
+                    "left": 0,
+                    "right": {
+                      "left": 1,
+                      "right": {
+                        "left": -1,
+                        "right": {
+                          "input": {
+                            "type": "minecraft:blend_alpha"
+                          },
+                          "type": "minecraft:cache"
+                        },
+                        "type": "minecraft:mul"
+                      },
+                      "type": "minecraft:add"
+                    },
+                    "type": "minecraft:mul"
+                  },
+                  "right": {
+                    "left": {
+                      "type": "minecraft:clamp",
+                      "min": 0,
+                      "max": 1.28,
+                      "input": {
+                        "type": "minecraft:spline",
+                        "spline": {
+                          "coordinate": "minecraft:overworld/continents",
+                          "points": [
+                            {
+                              "location": 0,
+                              "value": {
+                                "coordinate": "minecraft:overworld/erosion",
+                                "points": [
+                                  {
+                                    "location": 0.3,
+                                    "value": 0,
+                                    "derivative": 0
+                                  },
+                                  {
+                                    "location": 0.4,
+                                    "value": {
+                                      "coordinate": "minecraft:overworld/ridges",
+                                      "points": [
+                                        {
+                                          "location": 0,
+                                          "value": 0,
+                                          "derivative": 1.75
+                                        }
+                                      ]
+                                    },
+                                    "derivative": 0
+                                  }
+                                ]
+                              },
+                              "derivative": 0
+                            },
+                            {
+                              "location": 0.15,
+                              "value": 0,
+                              "derivative": 0
+                            },
+                            {
+                              "location": 0.3,
+                              "value": {
+                                "coordinate": "minecraft:overworld/erosion",
+                                "points": [
+                                  {
+                                    "location": -0.3,
+                                    "value": {
+                                      "coordinate": "minecraft:overworld/ridges",
+                                      "points": [
+                                        {
+                                          "location": -0.5,
+                                          "value": 0.65,
+                                          "derivative": 0
+                                        },
+                                        {
+                                          "location": -0.3,
+                                          "value": 0,
+                                          "derivative": -3
+                                        },
+                                        {
+                                          "location": 0,
+                                          "value": 0,
+                                          "derivative": 0
+                                        },
+                                        {
+                                          "location": 0.3,
+                                          "value": 0,
+                                          "derivative": 4
+                                        },
+                                        {
+                                          "location": 0.5,
+                                          "value": 0.85,
+                                          "derivative": 0
+                                        }
+                                      ]
+                                    },
+                                    "derivative": 0
+                                  },
+                                  {
+                                    "location": 0,
+                                    "value": {
+                                      "coordinate": "minecraft:overworld/ridges",
+                                      "points": [
+                                        {
+                                          "location": -0.5,
+                                          "value": 0.15,
+                                          "derivative": 0
+                                        },
+                                        {
+                                          "location": -0.3,
+                                          "value": 0,
+                                          "derivative": 1.5
+                                        },
+                                        {
+                                          "location": 0,
+                                          "value": 0,
+                                          "derivative": 0
+                                        }
+                                      ]
+                                    },
+                                    "derivative": 0
+                                  },
+                                  {
+                                    "location": 0.3,
+                                    "value": {
+                                      "coordinate": "minecraft:overworld/ridges",
+                                      "points": [
+                                        {
+                                          "location": -0.5,
+                                          "value": 0,
+                                          "derivative": 0
+                                        },
+                                        {
+                                          "location": -0.3,
+                                          "value": 0,
+                                          "derivative": 0
+                                        },
+                                        {
+                                          "location": 0,
+                                          "value": 0,
+                                          "derivative": 0
+                                        },
+                                        {
+                                          "location": 0.3,
+                                          "value": 0,
+                                          "derivative": 0
+                                        },
+                                        {
+                                          "location": 0.5,
+                                          "value": 0,
+                                          "derivative": 0
+                                        }
+                                      ]
+                                    },
+                                    "derivative": 0
+                                  }
+                                ]
+                              },
+                              "derivative": 0
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "right": {
+                      "input": {
+                        "type": "minecraft:blend_alpha"
+                      },
+                      "type": "minecraft:cache"
+                    },
+                    "type": "minecraft:mul"
+                  },
+                  "type": "minecraft:add"
+                },
+                "type": "minecraft:cache"
+              },
+              "type": "minecraft:cache"
+            },
+            "right": {
+              "input": {
+                "noise": "minecraft:jagged",
+                "xz_scale": 1500,
+                "y_scale": 0,
+                "type": "minecraft:noise"
+              },
+              "type": "minecraft:half_negative"
+            },
+            "type": "minecraft:mul"
+          },
+          "type": "minecraft:add"
+        },
+        "right": "shioh:ryugu/base/factor",
+        "type": "minecraft:mul"
+      },
+      "type": "minecraft:quarter_negative"
+    },
+    "type": "minecraft:mul"
+  },
+  "right": "shioh:overworld/ridges",
+  "type": "minecraft:add"
+}

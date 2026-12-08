@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "sengoku:shinobi_lord_spawn_egg"
+    },
+    "title": {
+      "translate": "sengoku.advancements.man_without_honor.title"
+    },
+    "description": {
+      "translate": "sengoku.advancements.man_without_honor.description"
+    },
+    "frame": "challenge",
+    "hidden": true
+  },
+  "parent": "shioh:main/hunting_rats",
+  "criteria": {
+    "giant_killed": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "sengoku:shinobi_lord"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 375
+  }
+}

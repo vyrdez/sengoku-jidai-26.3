@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": "sengoku:iron_sand",
+  "result": {
+    "id": "sengoku:raw_tamahagane"
+  },
+  "experience": 0.7,
+  "cookingtime": 100
+}

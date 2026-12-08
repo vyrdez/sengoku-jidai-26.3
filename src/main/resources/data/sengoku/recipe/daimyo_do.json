@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "sengoku:seigun_upgrade_smithing_template",
+  "base": "minecraft:diamond_chestplate",
+  "addition": "sengoku:broken_armor_piece",
+  "result": {
+    "id": "sengoku:daimyo_do"
+  }
+}

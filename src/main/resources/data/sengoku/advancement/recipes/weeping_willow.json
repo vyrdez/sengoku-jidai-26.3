@@ -1,0 +1,35 @@
+{
+  "criteria": {
+    "obtain_warped_planks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["minecraft:warped_planks"] }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "sengoku:weeping_willow_checkered_shoji_door",
+      "sengoku:weeping_willow_checkered_double_shoji_door",
+      "sengoku:weeping_willow_checkered_triple_shoji_door",
+      "sengoku:weeping_willow_checkered_shoji_panel",
+      "sengoku:weeping_willow_paly_shoji_door",
+      "sengoku:weeping_willow_paly_double_shoji_door",
+      "sengoku:weeping_willow_paly_triple_shoji_door",
+      "sengoku:weeping_willow_paly_shoji_panel",
+      "sengoku:weeping_willow_shoji_door",
+      "sengoku:weeping_willow_double_shoji_door",
+      "sengoku:weeping_willow_triple_shoji_door",
+      "sengoku:weeping_willow_shoji_panel",
+      "sengoku:weeping_willow_covered_shoji_frame",
+      "sengoku:weeping_willow_checkered_shoji_frame",
+      "sengoku:weeping_willow_paly_shoji_frame",
+      "sengoku:weeping_willow_shoji_frame",
+      "sengoku:weeping_willow_tatami_block",
+      "sengoku:weeping_willow_tatami_mat",
+	  "shioh:warped_slab_to_plank"
+    ]
+  }
+}

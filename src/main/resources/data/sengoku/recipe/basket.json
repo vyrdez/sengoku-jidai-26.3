@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:composter"
+  ],
+  "result": {
+    "id": "sengoku:basket",
+    "count": 4
+  }
+}

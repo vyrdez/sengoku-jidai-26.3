@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "tansu_cabinet",
+  "pattern": [
+    "///",
+    "/#/",
+    "///"
+  ],
+  "key": {
+    "#": "minecraft:chest",
+    "/": "minecraft:acacia_planks"
+  },
+  "result": {
+    "id": "sengoku:keyaki_tansu_cabinet",
+    "count": 3
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "hay_block",
+  "pattern": [
+    "###",
+    "#/#",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:hay_block",
+    "/": "minecraft:black_dye"
+  },
+  "result": {
+    "id": "sengoku:dark_reeds_block",
+    "count": 8
+  }
+}

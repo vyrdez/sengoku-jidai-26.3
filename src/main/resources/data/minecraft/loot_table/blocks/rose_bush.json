@@ -1,0 +1,160 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0,
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:match_block",
+            "blocks": "minecraft:rose_bush",
+            "state": {
+              "half": "lower"
+            }
+          },
+          {
+            "type": "minecraft:location_check",
+            "offsetY": 1,
+            "predicate": {
+              "dimension": "minecraft:overworld",
+              "block": {
+                "blocks": [
+                  "minecraft:rose_bush"
+                ],
+                "state": {
+                  "half": "upper"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:shears"
+                  ]
+                }
+              },
+              "modifier": {
+                "add": false,
+                "count": 2,
+                "type": "minecraft:set_count"
+              },
+              "name": "minecraft:rose_bush"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:all_of",
+                "terms": [
+                  {
+                    "type": "minecraft:location_check",
+                    "predicate": {
+                      "dimension": "minecraft:overworld"
+                    }
+                  },
+                  {
+                    "type": "minecraft:survives_explosion"
+                  },
+                  {
+                    "chance": 0.125,
+                    "type": "minecraft:random_chance"
+                  }
+                ]
+              },
+              "name": "minecraft:rose_bush"
+            }
+          ]
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "bonus_rolls": 0,
+      "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:match_block",
+            "blocks": "minecraft:rose_bush",
+            "state": {
+              "half": "upper"
+            }
+          },
+          {
+            "type": "minecraft:location_check",
+            "offsetY": -1,
+            "predicate": {
+              "dimension": "minecraft:overworld",
+              "block": {
+                "blocks": [
+                  "minecraft:rose_bush"
+                ],
+                "state": {
+                  "half": "lower"
+                }
+              }
+            }
+          }
+        ]
+      },
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:match_tool",
+                "predicate": {
+                  "items": [
+                    "minecraft:shears"
+                  ]
+                }
+              },
+              "modifier": {
+                "add": false,
+                "count": 2,
+                "type": "minecraft:set_count"
+              },
+              "name": "minecraft:rose_bush"
+            },
+            {
+              "type": "minecraft:item",
+              "condition": {
+                "type": "minecraft:all_of",
+                "terms": [
+                  {
+                    "type": "minecraft:location_check",
+                    "predicate": {
+                      "dimension": "minecraft:overworld"
+                    }
+                  },
+                  {
+                    "type": "minecraft:survives_explosion"
+                  },
+                  {
+                    "chance": 0.0125,
+                    "type": "minecraft:random_chance"
+                  }
+                ]
+              },
+              "name": "minecraft:poppy"
+            }
+          ]
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "minecraft:blocks/rose_bush"
+}

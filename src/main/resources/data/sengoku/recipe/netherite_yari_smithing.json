@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "minecraft:netherite_ingot",
+  "base": "sengoku:diamond_yari",
+  "result": {
+    "id": "sengoku:netherite_yari"
+  },
+  "template": "minecraft:netherite_upgrade_smithing_template"
+}

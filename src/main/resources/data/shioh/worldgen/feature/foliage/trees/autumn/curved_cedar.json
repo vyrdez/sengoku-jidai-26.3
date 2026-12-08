@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:random_selector",
+  "default": {
+    "feature": "shioh:foliage/trees/autumn/tree_curved_cedar",
+    "placement": []
+  },
+  "features": [
+    {
+      "chance": 0.33333334,
+      "feature": {
+        "feature": "shioh:foliage/trees/autumn/tree_curved_cedar",
+        "placement": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "shoji_panel",
+  "key": {
+    "#": "minecraft:dark_oak_planks",
+    "P": "minecraft:paper"
+  },
+  "pattern": [
+    "PPP",
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "sengoku:dark_cedar_shoji_panel"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "shioh:foliage/trees/hotspring/hotspring_autumnal_tree2",
+  "features": [
+    {
+      "chance": 0.4,
+      "feature": "shioh:foliage/trees/hotspring/hotspring_autumnal_tree1"
+    },
+    {
+      "chance": 0.2,
+      "feature": "shioh:foliage/trees/hotspring/hotspring_pine"
+    }
+  ]
+}

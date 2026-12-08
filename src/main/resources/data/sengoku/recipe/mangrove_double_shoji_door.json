@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "double_shoji_door",
+  "key": {
+    "#": "sengoku:mangrove_shoji_door"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sengoku:mangrove_double_shoji_door"
+  }
+}

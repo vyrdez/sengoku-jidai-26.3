@@ -1,0 +1,48 @@
+{
+  "replace": false,
+  "values": [
+    "sengoku:oak_shoji_panel",
+    "sengoku:oak_checkered_shoji_panel",
+    "sengoku:oak_paly_shoji_panel",
+
+    "sengoku:birch_shoji_panel",
+    "sengoku:birch_checkered_shoji_panel",
+    "sengoku:birch_paly_shoji_panel",
+
+    "sengoku:black_pine_shoji_panel",
+    "sengoku:black_pine_checkered_shoji_panel",
+    "sengoku:black_pine_paly_shoji_panel",
+
+    "sengoku:dark_cedar_shoji_panel",
+    "sengoku:dark_cedar_checkered_shoji_panel",
+    "sengoku:dark_cedar_paly_shoji_panel",
+
+    "sengoku:keyaki_shoji_panel",
+    "sengoku:keyaki_checkered_shoji_panel",
+    "sengoku:keyaki_paly_shoji_panel",
+
+    "sengoku:kiso_shoji_panel",
+    "sengoku:kiso_checkered_shoji_panel",
+    "sengoku:kiso_paly_shoji_panel",
+
+    "sengoku:mangrove_shoji_panel",
+    "sengoku:mangrove_checkered_shoji_panel",
+    "sengoku:mangrove_paly_shoji_panel",
+
+    "sengoku:bamboo_shoji_panel",
+    "sengoku:bamboo_checkered_shoji_panel",
+    "sengoku:bamboo_paly_shoji_panel",
+
+    "sengoku:sakura_shoji_panel",
+    "sengoku:sakura_checkered_shoji_panel",
+    "sengoku:sakura_paly_shoji_panel",
+
+    "sengoku:bloodgood_shoji_panel",
+    "sengoku:bloodgood_checkered_shoji_panel",
+    "sengoku:bloodgood_paly_shoji_panel",
+
+    "sengoku:weeping_willow_shoji_panel",
+    "sengoku:weeping_willow_checkered_shoji_panel",
+    "sengoku:weeping_willow_paly_shoji_panel"
+  ]
+}

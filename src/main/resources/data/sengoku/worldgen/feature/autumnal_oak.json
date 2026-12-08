@@ -1,0 +1,58 @@
+{
+  "type": "minecraft:tree",
+  "ignore_vines": false,
+  "minimum_size": {
+    "type": "minecraft:two_layers_feature_size",
+    "limit": 2,
+    "lower_size": 1,
+    "upper_size": 2
+  },
+  "sapling_provider": {
+    "id": "minecraft:oak_sapling",
+    "properties": {
+      "stage": "0"
+    }
+  },
+  "dirt_provider": {
+    "id": "minecraft:dirt"
+  },
+  "trunk_provider": {
+    "id": "minecraft:oak_log",
+    "properties": {
+      "axis": "y"
+    }
+  },
+  "foliage_provider": {
+    "id": "sengoku:autumnal_oak_leaves",
+    "properties": {
+      "persistent": "false",
+      "distance": "7"
+    }
+  },
+  "trunk_placer": {
+    "type": "minecraft:straight_trunk_placer",
+    "base_height": 6,
+    "height_rand_a": 5,
+    "height_rand_b": 8
+  },
+  "foliage_placer": {
+    "type": "minecraft:spruce_foliage_placer",
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 2,
+      "max_inclusive": 3
+    },
+    "offset": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 0,
+      "max_inclusive": 2
+    },
+    "trunk_height": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 3,
+      "max_inclusive": 4
+    }
+  },
+  "decorators": [],
+  "below_trunk_provider": "minecraft:soil_beneath_tree"
+}

@@ -1,0 +1,158 @@
+{
+  "type": "minecraft:add",
+  "left": {
+    "type": "minecraft:mul",
+    "left": {
+      "type": "minecraft:mul",
+      "left": {
+        "type": "minecraft:mul",
+        "left": {
+          "type": "minecraft:spline",
+          "min_value": -64,
+          "max_value": 64,
+          "spline": {
+            "coordinate": {
+              "type": "minecraft:interpolated",
+              "input": "shioh:overworld/continents",
+              "cell_size_xz": 4,
+              "cell_size_y": 8
+            },
+            "points": [
+              {
+                "location": -0.305,
+                "derivative": 0,
+                "value": 0
+              },
+              {
+                "location": -0.245,
+                "derivative": 0,
+                "value": 1.5
+              },
+              {
+                "location": -0.155,
+                "derivative": 0,
+                "value": 0
+              }
+            ]
+          }
+        },
+        "right": {
+          "type": "minecraft:spline",
+          "min_value": -64,
+          "max_value": 64,
+          "spline": {
+            "coordinate": {
+              "type": "minecraft:interpolated",
+              "input": "shioh:overworld/legacy/erosion_folded",
+              "cell_size_xz": 4,
+              "cell_size_y": 8
+            },
+            "points": [
+              {
+                "location": 0.15,
+                "derivative": 0,
+                "value": 1
+              },
+              {
+                "location": 0.3,
+                "derivative": 0,
+                "value": 0
+              }
+            ]
+          }
+        }
+      },
+      "right": {
+        "type": "minecraft:mul",
+        "left": {
+          "type": "minecraft:spline",
+          "min_value": -64,
+          "max_value": 64,
+          "spline": {
+            "coordinate": {
+              "type": "minecraft:add",
+              "left": "minecraft:y",
+              "right": {
+                "type": "minecraft:mul",
+                "left": {
+                  "type": "minecraft:add",
+                  "left": {
+                    "type": "minecraft:noise",
+                    "noise": "shioh:offset/1",
+                    "xz_scale": 0.5,
+                    "y_scale": 0
+                  },
+                  "right": {
+                    "type": "minecraft:noise",
+                    "noise": "shioh:offset/2",
+                    "xz_scale": 0.5,
+                    "y_scale": 0
+                  }
+                },
+                "right": 2
+              }
+            },
+            "points": [
+              {
+                "location": 48,
+                "derivative": 0,
+                "value": 0
+              },
+              {
+                "location": 64,
+                "derivative": 0,
+                "value": {
+                  "coordinate": {
+                    "type": "minecraft:noise",
+                    "noise": "shioh:cliffs/rarity",
+                    "xz_scale": 0.25,
+                    "y_scale": 0
+                  },
+                  "points": [
+                    {
+                      "location": -0.15,
+                      "derivative": 0,
+                      "value": 1
+                    },
+                    {
+                      "location": -0.05,
+                      "derivative": 0,
+                      "value": 0.2
+                    }
+                  ]
+                }
+              },
+              {
+                "location": 128,
+                "derivative": 0,
+                "value": {
+                  "coordinate": {
+                    "type": "minecraft:noise",
+                    "noise": "shioh:cliffs/rarity",
+                    "xz_scale": 0.25,
+                    "y_scale": 0
+                  },
+                  "points": [
+                    {
+                      "location": -0.15,
+                      "derivative": 0,
+                      "value": 0
+                    },
+                    {
+                      "location": -0.05,
+                      "derivative": 0,
+                      "value": 0.5
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "right": 1
+      }
+    },
+    "right": -2
+  },
+  "right": 0.175
+}

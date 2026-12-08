@@ -1,0 +1,127 @@
+{
+  "type": "minecraft:max",
+  "left": {
+    "type": "minecraft:min",
+    "left": {
+      "type": "minecraft:min",
+      "left": {
+        "type": "minecraft:min",
+        "left": {
+          "type": "minecraft:add",
+          "left": {
+            "type": "minecraft:mul",
+            "left": 4.0,
+            "right": {
+              "type": "minecraft:square",
+              "input": {
+                "type": "minecraft:noise",
+                "noise": "minecraft:cave_layer",
+                "xz_scale": 1.0,
+                "y_scale": 8.0
+              }
+            }
+          },
+          "right": {
+            "type": "minecraft:add",
+            "left": {
+              "type": "minecraft:clamp",
+              "input": {
+                "type": "minecraft:add",
+                "left": 0.27,
+                "right": {
+                  "type": "minecraft:noise",
+                  "noise": "minecraft:cave_cheese",
+                  "xz_scale": 1.0,
+                  "y_scale": 0.6666666666666666
+                }
+              },
+              "max": 1.0,
+              "min": -1.0
+            },
+            "right": 0.1
+          }
+        },
+        "right": "minecraft:overworld/caves/entrances"
+      },
+      "right": {
+        "type": "minecraft:add",
+        "left": "minecraft:overworld/caves/spaghetti_2d",
+        "right": "minecraft:overworld/caves/spaghetti_roughness_function"
+      }
+    },
+    "right": {
+      "type": "minecraft:add",
+      "left": 0.1,
+      "right": {
+        "type": "minecraft:mul",
+        "left": {
+          "type": "minecraft:spline",
+          "min_value": -64,
+          "max_value": 64,
+          "spline": {
+            "coordinate": "minecraft:y",
+            "points": [
+              {
+                "location": -58,
+                "derivative": 0,
+                "value": -10
+              },
+              {
+                "location": -50,
+                "derivative": 1,
+                "value": -20
+              },
+              {
+                "location": -42,
+                "derivative": 0,
+                "value": 0
+              }
+            ]
+          }
+        },
+        "right": {
+          "type": "minecraft:max",
+          "left": 0,
+          "right": {
+            "type": "minecraft:add",
+            "left": {
+              "type": "minecraft:add",
+              "left": 0.05,
+              "right": {
+                "type": "minecraft:mul",
+                "left": 0.1,
+                "right": {
+                  "type": "minecraft:noise",
+                  "noise": "minecraft:spaghetti_2d_thickness",
+                  "xz_scale": 8,
+                  "y_scale": 0
+                }
+              }
+            },
+            "right": {
+              "type": "minecraft:mul",
+              "left": -1,
+              "right": {
+                "type": "minecraft:abs",
+                "input": {
+                  "type": "minecraft:noise",
+                  "noise": "minecraft:spaghetti_2d",
+                  "xz_scale": 0.5,
+                  "y_scale": 0
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "right": {
+    "type": "minecraft:range_choice",
+    "input": "minecraft:overworld/caves/pillars",
+    "max_exclusive": 0.03,
+    "min_inclusive": -1000000.0,
+    "when_in_range": -1000000.0,
+    "when_out_of_range": "minecraft:overworld/caves/pillars"
+  }
+}

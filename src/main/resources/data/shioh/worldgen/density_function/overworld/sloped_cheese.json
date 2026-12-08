@@ -1,0 +1,52 @@
+{
+  "type": "minecraft:max",
+  "left": {
+    "type": "minecraft:add",
+    "left": -0.2,
+    "right": {
+      "type": "minecraft:mul",
+      "left": "shioh:overworld/wackiness",
+      "right": {
+        "type": "minecraft:add",
+        "left": 0.2,
+        "right": "minecraft:overworld/ridges"
+      }
+    }
+  },
+  "right": {
+    "type": "minecraft:add",
+    "left": {
+      "type": "minecraft:mul",
+      "left": "shioh:overworld/wackiness",
+      "right": "minecraft:overworld/ridges"
+    },
+    "right": {
+      "type": "minecraft:add",
+      "left": "shioh:overworld/depth",
+      "right": {
+        "type": "minecraft:mul",
+        "left": "minecraft:overworld/jaggedness",
+        "right": {
+          "type": "minecraft:add",
+          "left": {
+            "type": "minecraft:mul",
+            "left": -0.1,
+            "right": "shioh:hbridges/weathering"
+          },
+          "right": {
+            "type": "minecraft:add",
+            "left": {
+              "type": "minecraft:cache",
+              "input": {
+                "type": "minecraft:mul",
+                "left": "shioh:hbridges/ridges",
+                "right": -1
+              }
+            },
+            "right": 0.6
+          }
+        }
+      }
+    }
+  }
+}

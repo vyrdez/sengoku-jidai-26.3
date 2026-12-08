@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:random_selector",
+  "default": {
+    "feature": "shioh:foliage/trees/bamboo/bamboo_high_maple",
+    "placement": []
+  },
+  "features": [
+    {
+      "chance": 0.93333334,
+      "feature": {
+        "feature": "shioh:foliage/trees/bamboo/bamboo_high_maple",
+        "placement": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "iron_kanabo",
+  "pattern": [
+    " # ",
+    " # ",
+    " / "
+  ],
+  "key": {
+    "#": "minecraft:iron_ingot",
+    "/": "#minecraft:logs"
+  },
+  "result": {
+    "id": "sengoku:stone_kanabo",
+    "count": 1
+  }
+}

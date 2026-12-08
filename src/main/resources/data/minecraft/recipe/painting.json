@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "minecraft:stick",
+    "i": "minecraft:ink_sac",
+    "X": "minecraft:paper"
+  },
+  "pattern": [
+    "XXX",
+    "XXX",
+    "##i"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:painting"
+  }
+}

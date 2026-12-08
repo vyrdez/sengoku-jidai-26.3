@@ -1,0 +1,87 @@
+{
+  "name": "meme",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 3,
+      "element": {
+        "location": "shioh:outposts/takeda/takeda_outpost_wall1",
+        "processors": "minecraft:empty",
+        "projection": "terrain_matching",
+        "element_type": "sengoku:terrain_filling_with_water"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "location": "shioh:outposts/takeda/takeda_outpost_wall_outer1",
+        "processors": "minecraft:empty",
+        "projection": "terrain_matching",
+        "element_type": "sengoku:terrain_filling_with_water"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "location": "shioh:outposts/takeda/takeda_outpost_wall_end1",
+        "processors": "minecraft:empty",
+        "projection": "terrain_matching",
+        "element_type": "sengoku:terrain_filling_with_water"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "location": "shioh:outposts/takeda/takeda_outpost_wall2",
+        "processors": "minecraft:empty",
+        "projection": "terrain_matching",
+        "element_type": "sengoku:terrain_filling_with_water"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "location": "shioh:outposts/takeda/takeda_outpost_wall_outer2",
+        "processors": "minecraft:empty",
+        "projection": "terrain_matching",
+        "element_type": "sengoku:terrain_filling_with_water"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "location": "shioh:outposts/takeda/takeda_outpost_wall_end2",
+        "processors": "minecraft:empty",
+        "projection": "terrain_matching",
+        "element_type": "sengoku:terrain_filling_with_water"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "location": "shioh:outposts/takeda/takeda_road1",
+        "processors": "minecraft:empty",
+        "projection": "terrain_matching",
+        "element_type": "sengoku:terrain_filling_with_water"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "location": "shioh:outposts/takeda/takeda_outpost_wall_singular1",
+        "processors": "minecraft:empty",
+        "projection": "terrain_matching",
+        "element_type": "sengoku:terrain_filling_with_water"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "location": "shioh:outposts/takeda/takeda_outpost_wall_singular2",
+        "processors": "minecraft:empty",
+        "projection": "terrain_matching",
+        "element_type": "sengoku:terrain_filling_with_water"
+      }
+    }
+  ]
+}

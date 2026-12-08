@@ -1,0 +1,44 @@
+{
+  "pools": [
+    {
+      "rolls": 5,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:splash_potion",
+          "weight": 5,
+          "modifier": {
+            "type": "minecraft:set_potion",
+            "id": "minecraft:awkward"
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sengoku:broken_hilt_piece",
+          "weight": 1,
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 2,
+              "type": "minecraft:uniform"
+            }
+          }
+        },
+        {
+          "type": "minecraft:item",
+          "name": "sengoku:tattered_shinobi_cloth",
+          "weight": 8,
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 7,
+              "type": "minecraft:uniform"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

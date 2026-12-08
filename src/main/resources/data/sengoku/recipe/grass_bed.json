@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "grass_bed",
+  "key": {
+    "#": "#minecraft:planks",
+    "X": "#minecraft:reeds"
+  },
+  "pattern": [
+    "XXX",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sengoku:grass_bed"
+  }
+}

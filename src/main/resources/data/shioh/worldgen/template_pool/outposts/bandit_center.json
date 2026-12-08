@@ -1,0 +1,60 @@
+{
+  "name": "meme",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 3,
+      "element": {
+        "location": "shioh:outposts/bandit/bandit_center1",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "location": "shioh:outposts/bandit/bandit_center2",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "location": "shioh:outposts/bandit/bandit_center_small1",
+        "processors": "minecraft:empty",
+        "projection": "terrain_matching",
+        "element_type": "sengoku:terrain_filling_with_water"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "location": "shioh:outposts/bandit/bandit_center_small2",
+        "processors": "minecraft:empty",
+        "projection": "terrain_matching",
+        "element_type": "sengoku:terrain_filling_with_water"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "location": "shioh:outposts/bandit/bandit_center_medium1",
+        "processors": "minecraft:empty",
+        "projection": "terrain_matching",
+        "element_type": "sengoku:terrain_filling_with_water"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "location": "shioh:outposts/bandit/bandit_center_medium2",
+        "processors": "minecraft:empty",
+        "projection": "terrain_matching",
+        "element_type": "sengoku:terrain_filling_with_water"
+      }
+    }
+  ]
+}

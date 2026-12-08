@@ -1,0 +1,38 @@
+{
+  "parent": "shioh:yokai/root",
+  "criteria": {
+    "killed_dragon": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:ender_dragon"
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "sengoku.advancements.kill_ryujin.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "id": "minecraft:ender_dragon_spawn_egg"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "sengoku.advancements.kill_ryujin.title"
+    }
+  },
+  "requirements": [
+    [
+      "killed_dragon"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

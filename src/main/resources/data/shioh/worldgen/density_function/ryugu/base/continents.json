@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:cache",
+  "input": {
+    "type": "minecraft:noise",
+    "noise": "shioh:ryugu/terrain/continentalness",
+    "shift_x": {
+      "type": "minecraft:mul",
+      "left": 0.125,
+      "right": {
+        "type": "minecraft:mul",
+        "left": {
+          "type": "minecraft:mul",
+          "left": "shioh:ryugu/thing_i_stole_from_nullscape/global",
+          "right": "shioh:ryugu/thing_i_stole_from_nullscape/x"
+        },
+        "right": {
+          "type": "minecraft:noise",
+          "noise": "shioh:ryugu/math/shift_x",
+          "xz_scale": 0.167,
+          "y_scale": 0.5
+        }
+      }
+    },
+    "shift_y": 0,
+    "shift_z": {
+      "type": "minecraft:mul",
+      "left": 0.125,
+      "right": {
+        "type": "minecraft:mul",
+        "left": {
+          "type": "minecraft:mul",
+          "left": "shioh:ryugu/thing_i_stole_from_nullscape/global",
+          "right": "shioh:ryugu/thing_i_stole_from_nullscape/z"
+        },
+        "right": {
+          "type": "minecraft:noise",
+          "noise": "shioh:ryugu/math/shift_z",
+          "xz_scale": 0.167,
+          "y_scale": 0.5
+        }
+      }
+    },
+    "xz_scale": 0.25,
+    "y_scale": 0.065
+  }
+}

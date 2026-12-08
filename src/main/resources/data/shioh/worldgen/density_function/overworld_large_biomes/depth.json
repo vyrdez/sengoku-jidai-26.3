@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:add",
+  "left": {
+    "type": "minecraft:gradient",
+    "from_coordinate": -64,
+    "to_coordinate": 320,
+    "from_value": 1.5,
+    "to_value": -1.5,
+    "axis": "y"
+  },
+  "right": "minecraft:overworld_large_biomes/offset"
+}

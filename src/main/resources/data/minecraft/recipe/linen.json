@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "linen",
+  "key": {
+    "#": "sengoku:ramie_fiber"
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "count": 9,
+    "id": "minecraft:string"
+  },
+  "show_notification": true
+}

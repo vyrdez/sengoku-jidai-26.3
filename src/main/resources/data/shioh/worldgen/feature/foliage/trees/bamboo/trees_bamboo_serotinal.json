@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:random_selector",
+  "default": {
+    "feature": "shioh:foliage/trees/bamboo/bamboo_high_serotinal2",
+    "placement": []
+  },
+  "features": [
+    {
+      "chance": 0.53333334,
+      "feature": {
+        "feature": "shioh:foliage/trees/bamboo/bamboo_high_serotinal1",
+        "placement": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "shioh:foliage/trees/birch/thin_birch_autumnal",
+  "features": [
+    {
+      "chance": 0.5,
+      "feature": "shioh:foliage/trees/birch/thin_birch2"
+    }
+  ]
+}

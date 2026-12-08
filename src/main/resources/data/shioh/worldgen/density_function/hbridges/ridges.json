@@ -1,0 +1,91 @@
+{
+  "type": "minecraft:cache",
+  "input": {
+    "type": "minecraft:cache",
+    "input": {
+      "type": "minecraft:add",
+      "left": "shioh:hbridges/noiseshift/base",
+      "right": {
+        "type": "minecraft:mul",
+        "left": {
+          "type": "minecraft:spline",
+          "spline": {
+            "coordinate": {
+              "type": "minecraft:add",
+              "left": -0.05,
+              "right": {
+                "type": "minecraft:add",
+                "left": {
+                  "type": "minecraft:mul",
+                  "left": 0.2,
+                  "right": {
+                    "type": "minecraft:noise",
+                    "noise": "shioh:mt_fuji_ridge",
+                    "xz_scale": 250,
+                    "y_scale": 0
+                  }
+                },
+                "right": "shioh:overworld/continents"
+              }
+            },
+            "points": [
+              {
+                "location": -0.5,
+                "value": 0,
+                "derivative": 0
+              },
+              {
+                "location": -0.164,
+                "value": 0,
+                "derivative": 0
+              },
+              {
+                "location": 0.7,
+                "value": 0.5,
+                "derivative": 1.3100436681222607
+              },
+              {
+                "location": 1.4957218502292502,
+                "value": 0.9966698642152904,
+                "derivative": 0
+              }
+            ]
+          }
+        },
+        "right": {
+          "type": "minecraft:add",
+          "left": {
+            "type": "minecraft:mul",
+            "left": {
+              "type": "minecraft:mul",
+              "left": {
+                "type": "minecraft:add",
+                "left": "shioh:roughness",
+                "right": {
+                  "type": "minecraft:mul",
+                  "left": "shioh:orogeny",
+                  "right": "shioh:mountains_base"
+                }
+              },
+              "right": {
+                "type": "minecraft:mul",
+                "left": "shioh:mountains_shape",
+                "right": "shioh:orogeny"
+              }
+            },
+            "right": 0.04
+          },
+          "right": {
+            "type": "minecraft:mul",
+            "left": {
+              "type": "minecraft:mul",
+              "left": "shioh:orogeny",
+              "right": "shioh:mountains_base"
+            },
+            "right": 0.01
+          }
+        }
+      }
+    }
+  }
+}

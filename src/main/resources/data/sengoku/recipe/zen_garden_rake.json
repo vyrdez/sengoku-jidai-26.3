@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "/ /",
+    "///",
+    " / "
+  ],
+  "key": {
+    "/": "minecraft:bamboo"
+  },
+  "result": {
+    "id": "sengoku:zen_garden_rake",
+    "count": 1
+  }
+}

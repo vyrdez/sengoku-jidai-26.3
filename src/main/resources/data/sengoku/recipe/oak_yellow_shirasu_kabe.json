@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "wooded_kabe",
+  "key": {
+    "#": "minecraft:yellow_terracotta",
+    "X": "minecraft:oak_planks"
+  },
+  "pattern": [
+    "###",
+    "#X#",
+    "###"
+  ],
+  "result": {
+    "count": 8,
+    "id": "sengoku:oak_yellow_shirasu_kabe"
+  }
+}

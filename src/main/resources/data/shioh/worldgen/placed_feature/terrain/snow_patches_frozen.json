@@ -1,0 +1,123 @@
+{
+  "feature": "shioh:terrain/patch_snow_large",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 4
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "lithostitched:condition",
+      "condition": {
+        "type": "lithostitched:any_of",
+        "conditions": [
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              -12,
+              0,
+              0
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/pure_winter"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              12,
+              0,
+              0
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/pure_winter"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              0,
+              0,
+              -12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/pure_winter"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              0,
+              0,
+              12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/pure_winter"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              -12,
+              0,
+              -12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/pure_winter"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              -12,
+              0,
+              12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/pure_winter"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              12,
+              0,
+              -12
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/pure_winter"
+            }
+          },
+          {
+            "type": "lithostitched:offset",
+            "offset": [
+              12,
+              0,
+              0
+            ],
+            "condition": {
+              "type": "lithostitched:in_biome",
+              "biomes": "#shioh:collections/pure_winter"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

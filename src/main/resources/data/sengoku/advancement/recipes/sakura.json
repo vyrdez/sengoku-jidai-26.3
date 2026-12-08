@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_cherry_planks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["minecraft:cherry_planks"]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "sengoku:sakura_checkered_shoji_door",
+      "sengoku:sakura_checkered_double_shoji_door",
+      "sengoku:sakura_checkered_triple_shoji_door",
+      "sengoku:sakura_checkered_shoji_panel",
+      "sengoku:sakura_paly_shoji_door",
+      "sengoku:sakura_paly_double_shoji_door",
+      "sengoku:sakura_paly_triple_shoji_door",
+      "sengoku:sakura_paly_shoji_panel",
+      "sengoku:sakura_shoji_door",
+      "sengoku:sakura_double_shoji_door",
+      "sengoku:sakura_triple_shoji_door",
+      "sengoku:sakura_shoji_panel",
+      "sengoku:sakura_covered_shoji_frame",
+      "sengoku:sakura_checkered_shoji_frame",
+      "sengoku:sakura_paly_shoji_frame",
+      "sengoku:sakura_shoji_frame",
+      "sengoku:sakura_tatami_block",
+      "sengoku:sakura_tatami_mat",
+	  "shioh:cherry_slab_to_plank"
+    ]
+  }
+}

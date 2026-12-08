@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "diamond_kanabo",
+  "pattern": [
+    " # ",
+    " # ",
+    " / "
+  ],
+  "key": {
+    "#": "minecraft:diamond",
+    "/": "#minecraft:logs"
+  },
+  "result": {
+    "id": "sengoku:diamond_kanabo",
+    "count": 1
+  }
+}

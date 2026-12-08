@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "wooden_kanabo",
+  "pattern": [
+    " # ",
+    " # ",
+    " / "
+  ],
+  "key": {
+    "#": "#minecraft:planks",
+    "/": "#minecraft:logs"
+  },
+  "result": {
+    "id": "sengoku:wooden_kanabo",
+    "count": 1
+  }
+}

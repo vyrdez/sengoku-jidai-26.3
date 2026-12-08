@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "tatami_block",
+  "pattern": [
+    "##",
+    "//",
+    "//"
+  ],
+  "key": {
+    "#": "#minecraft:grass",
+    "/": "minecraft:spruce_planks"
+  },
+  "result": {
+    "id": "sengoku:black_pine_tatami_block",
+    "count": 6
+  }
+}

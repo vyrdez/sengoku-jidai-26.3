@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "triple_shoji_door",
+  "key": {
+    "#": "sengoku:black_pine_paly_shoji_door"
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sengoku:black_pine_paly_triple_shoji_door"
+  }
+}

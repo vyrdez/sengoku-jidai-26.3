@@ -1,0 +1,227 @@
+{
+  "temperature": 0.8,
+  "downfall": 0.9,
+  "has_precipitation": true,
+  "effects": {
+    "water_color": "#617b64",
+    "grass_color": "#6a7039",
+    "foliage_color": "#6a7039"
+  },
+  "carvers": [
+    "minecraft:cave",
+    "minecraft:cave_extra_underground",
+    "minecraft:canyon"
+  ],
+  "features": [
+    [],
+    [
+      "shioh:terrain/replace_stone_to_deepslate",
+      "shioh:misc/mossyboulders",
+      "minecraft:lake_lava_underground",
+      "minecraft:lake_lava_surface"
+    ],
+    [
+      "minecraft:amethyst_geode",
+      "sengoku:forest_rock",
+      "minecraft:large_dripstone"
+    ],
+    [
+      "minecraft:fossil_upper",
+      "minecraft:fossil_lower",
+      "minecraft:monster_room",
+      "minecraft:monster_room_deep"
+    ],
+    [
+      "shioh:terrain/patch_coarsedirt"
+    ],
+    [
+      "shioh:terrain/cave_disk_basalt",
+      "shioh:terrain/cave_disk_blackstone",
+      "shioh:terrain/cave_disk_magma"
+    ],
+    [
+      "minecraft:ore_dirt",
+      "minecraft:ore_gravel",
+      "minecraft:ore_granite_upper",
+      "minecraft:ore_granite_lower",
+      "minecraft:ore_diorite_upper",
+      "minecraft:ore_diorite_lower",
+      "minecraft:ore_andesite_upper",
+      "minecraft:ore_andesite_lower",
+      "minecraft:ore_tuff",
+      "minecraft:ore_coal_upper",
+      "minecraft:ore_coal_lower",
+      "minecraft:ore_iron_upper",
+      "minecraft:ore_iron_middle",
+      "minecraft:ore_iron_small",
+      "minecraft:ore_gold",
+      "minecraft:ore_gold_lower",
+      "minecraft:ore_redstone",
+      "minecraft:ore_redstone_lower",
+      "minecraft:ore_diamond",
+      "minecraft:ore_diamond_large",
+      "minecraft:ore_diamond_buried",
+      "minecraft:ore_lapis",
+      "minecraft:ore_lapis_buried",
+      "minecraft:ore_copper",
+      "minecraft:underwater_magma",
+      "minecraft:disk_clay",
+      "shioh:terrain/disk_mud_swamp",
+      "shioh:terrain/disk_muddy_roots_in_podzol",
+      "shioh:terrain/disk_mud_in_muddy_roots",
+      "sengoku:iron_sand_in_river"
+    ],
+    [
+      "shioh:terrain/dripstone_cluster",
+      "shioh:terrain/pointed_dripstone"
+    ],
+    [
+      "minecraft:spring_water",
+      "minecraft:spring_lava"
+    ],
+    [
+      "minecraft:glow_lichen",
+      "shioh:foliage/trees/swamp/trees_swamp",
+      "shioh:foliage/trees/swamp/weeping_mangrove_tree",
+      "minecraft:patch_grass_normal",
+      "shioh:misc/mossy_rocks",
+      "shioh:misc/mossy_stone_pillars",
+      "shioh:foliage/trees/swamp/trees_dead",
+      "minecraft:patch_dead_bush",
+      "minecraft:mudpond",
+      "minecraft:small_azalea",
+      "shioh:foliage/grass/flower_white",
+      "minecraft:patch_waterlily",
+      "minecraft:patch_grass_taiga",
+      "minecraft:brown_mushroom_swamp",
+      "minecraft:red_mushroom_swamp",
+      "minecraft:brown_mushroom_normal",
+      "minecraft:red_mushroom_normal",
+      "minecraft:patch_sugar_cane_swamp",
+      "minecraft:patch_pumpkin",
+      "minecraft:seagrass_swamp"
+    ],
+    [
+      "minecraft:freeze_top_layer"
+    ]
+  ],
+  "attributes": {
+    "minecraft:gameplay/natural_mob_spawns": {
+      "modifier": "overlay",
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "ambient": [
+            {
+              "type": "minecraft:bat",
+              "weight": 10,
+              "count": 8
+            }
+          ],
+          "axolotls": [
+            {
+              "type": "minecraft:axolotl",
+              "weight": 10,
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 6
+              }
+            }
+          ],
+          "creature": [
+            {
+              "type": "minecraft:pig",
+              "weight": 10,
+              "count": 4
+            },
+            {
+              "type": "sengoku:red_crowned_crane",
+              "weight": 10,
+              "count": 4
+            },
+            {
+              "type": "minecraft:frog",
+              "weight": 10,
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 2,
+                "max_inclusive": 5
+              }
+            }
+          ],
+          "misc": [],
+          "monster": [
+            {
+              "type": "minecraft:drowned",
+              "weight": 100,
+              "count": 4
+            },
+            {
+              "type": "minecraft:zombie_villager",
+              "weight": 95,
+              "count": 4
+            },
+            {
+              "type": "minecraft:bogged",
+              "weight": 60,
+              "count": 4
+            },
+            {
+              "type": "minecraft:ravager",
+              "weight": 3,
+              "count": 1
+            },
+            {
+              "type": "minecraft:endermite",
+              "weight": 5,
+              "count": 4
+            },
+            {
+              "type": "minecraft:slime",
+              "weight": 100,
+              "count": 4
+            },
+            {
+              "type": "minecraft:witch",
+              "weight": 5,
+              "count": 1
+            }
+          ],
+          "underground_water_creature": [
+            {
+              "type": "minecraft:glow_squid",
+              "weight": 10,
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 6
+              }
+            }
+          ],
+          "water_ambient": [],
+          "water_creature": []
+        }
+      }
+    },
+    "minecraft:visual/fog_color": "#c0d8ff",
+    "minecraft:visual/sky_color": "#78a7ff",
+    "minecraft:visual/water_fog_color": "#232317",
+    "minecraft:audio/ambient_sounds": {
+      "mood": {
+        "sound": "minecraft:ambient.cave",
+        "tick_delay": 6000,
+        "block_search_extent": 8,
+        "offset": 2
+      }
+    },
+    "minecraft:audio/background_music": {
+      "default": {
+        "sound": "minecraft:music.overworld.swamp",
+        "min_delay": 12000,
+        "max_delay": 24000,
+        "replace_current_music": false
+      }
+    }
+  }
+}

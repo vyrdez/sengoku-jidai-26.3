@@ -1,0 +1,45 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:barrel",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:lock": {
+                  "components": {
+                    "minecraft:custom_name": " "
+                  }
+                },
+                "minecraft:container_loot": {
+                  "loot_table": "shioh:loot_barrel"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_name",
+              "name": {
+                "text": "Loot Barrel",
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_lore",
+              "lore": [
+                {
+                  "text": "Smash it open",
+                  "color": "gray"
+                }
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

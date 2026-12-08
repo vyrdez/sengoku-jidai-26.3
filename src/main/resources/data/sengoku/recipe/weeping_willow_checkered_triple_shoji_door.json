@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "triple_shoji_door",
+  "key": {
+    "#": "sengoku:weeping_willow_checkered_shoji_door"
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "sengoku:weeping_willow_checkered_triple_shoji_door"
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "name": "meme",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin1",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin2",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin3",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin4",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin5",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin6",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin7",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin8",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin9",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin10",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin11",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin12",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin13",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin14",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin15",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin16",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin17",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin18",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin19",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin20",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin21",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/desert_ruin22",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/fire1",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "terrain_matching",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "location": "shioh:ruin/desert_ruin/fire2",
+        "processors": "shioh:house_generic_degradation",
+        "projection": "terrain_matching",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

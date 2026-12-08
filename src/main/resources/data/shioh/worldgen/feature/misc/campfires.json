@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft:campfire",
+          "properties": {
+            "facing": "north",
+            "lit": "false",
+            "signal_fire": "false",
+            "waterlogged": "false"
+          }
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft:campfire",
+          "properties": {
+            "facing": "south",
+            "lit": "false",
+            "signal_fire": "false",
+            "waterlogged": "false"
+          }
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft:campfire",
+          "properties": {
+            "facing": "west",
+            "lit": "false",
+            "signal_fire": "false",
+            "waterlogged": "false"
+          }
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft:campfire",
+          "properties": {
+            "facing": "east",
+            "lit": "false",
+            "signal_fire": "false",
+            "waterlogged": "false"
+          }
+        }
+      }
+    ]
+  }
+}

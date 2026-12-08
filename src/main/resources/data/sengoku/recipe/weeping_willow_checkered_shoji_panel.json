@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "checkered_shoji_panel",
+  "key": {
+    "#": "minecraft:warped_planks",
+    "P": "minecraft:paper",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "PSP",
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "sengoku:weeping_willow_checkered_shoji_panel"
+  },
+  "show_notification": true
+}

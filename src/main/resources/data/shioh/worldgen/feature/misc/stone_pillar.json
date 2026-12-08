@@ -1,0 +1,65 @@
+{
+  "type": "minecraft:tree",
+  "ignore_vines": true,
+  "force_dirt": true,
+  "minimum_size": {
+    "type": "minecraft:two_layers_feature_size",
+    "limit": 1,
+    "lower_size": 0,
+    "upper_size": 1
+  },
+  "dirt_provider": {
+    "id": "minecraft:grass_block",
+    "properties": {
+      "snowy": "false"
+    }
+  },
+  "trunk_provider": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": "minecraft:stone_brick_wall",
+        "weight": 1
+      },
+      {
+        "data": "minecraft:andesite_wall",
+        "weight": 1
+      },
+      {
+        "data": "minecraft:cobblestone_wall",
+        "weight": 1
+      }
+    ]
+  },
+  "foliage_provider": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft:air"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft:air"
+        }
+      }
+    ]
+  },
+  "trunk_placer": {
+    "type": "minecraft:straight_trunk_placer",
+    "base_height": 3,
+    "height_rand_a": 2,
+    "height_rand_b": 1
+  },
+  "foliage_placer": {
+    "type": "minecraft:fancy_foliage_placer",
+    "radius": 1,
+    "offset": 1,
+    "height": 5
+  },
+  "decorators": [],
+  "below_trunk_provider": "minecraft:soil_beneath_tree"
+}

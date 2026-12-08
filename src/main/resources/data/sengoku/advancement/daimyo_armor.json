@@ -1,0 +1,50 @@
+{
+  "parent": "minecraft:story/shiny_gear",
+  "criteria": {
+    "daimyo_armor": {
+      "conditions": {
+        "items": [
+          {
+            "items": "sengoku:daimyo_kabuto"
+          },
+          {
+            "items": "sengoku:daimyo_do"
+          },
+          {
+            "items": "sengoku:daimyo_haidate"
+          },
+          {
+            "items": "sengoku:daimyo_kusazuri"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "sengoku.advancements.daimyo_armor.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "sengoku:daimyo_do"
+    },
+
+    "title": {
+      "translate": "sengoku.advancements.daimyo_armor.title"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true,
+    "show_toast": true
+  },
+  "requirements": [
+    [
+      "daimyo_armor"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  },
+  "sends_telemetry_event": true
+}

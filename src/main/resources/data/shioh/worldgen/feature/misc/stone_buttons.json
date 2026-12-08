@@ -1,0 +1,52 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft:stone_button",
+          "properties": {
+            "face": "floor",
+            "facing": "north",
+            "powered": "true"
+          }
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft:stone_button",
+          "properties": {
+            "face": "floor",
+            "facing": "south",
+            "powered": "true"
+          }
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft:stone_button",
+          "properties": {
+            "face": "floor",
+            "facing": "west",
+            "powered": "true"
+          }
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft:stone_button",
+          "properties": {
+            "face": "floor",
+            "facing": "east",
+            "powered": "true"
+          }
+        }
+      }
+    ]
+  }
+}

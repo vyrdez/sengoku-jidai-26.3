@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "sengoku:seigun_upgrade_smithing_template",
+  "base": "minecraft:netherite_boots",
+  "addition": "sengoku:broken_armor_piece",
+  "result": {
+    "id": "sengoku:netherite_daimyo_kusazuri"
+  }
+}

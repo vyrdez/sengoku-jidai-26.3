@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:cache",
+  "input": {
+    "type": "minecraft:range_choice",
+    "input": "shioh:overworld/depth",
+    "min_inclusive": 0.05,
+    "max_exclusive": 63,
+    "when_in_range": "shioh:overworld/underground_river/parameters_3d",
+    "when_out_of_range": 0
+  }
+}

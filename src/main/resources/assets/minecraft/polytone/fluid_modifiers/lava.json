@@ -1,0 +1,6 @@
+{
+  "targets": [
+    "minecraft:lava"
+  ],
+  "colormap": "shioh:colormap_lava"
+}

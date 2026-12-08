@@ -1,0 +1,22 @@
+{
+  "feature": "minecraft:patch_taiga_grass",
+  "placement": [
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:matching_blocks",
+          "offset": [
+            0,
+            -1,
+            0
+          ],
+          "blocks": [
+            "minecraft:muddy_mangrove_roots"
+          ]
+        }
+      }
+    }
+  ]
+}

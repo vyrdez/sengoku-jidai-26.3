@@ -1,0 +1,34 @@
+{
+  "type": "lithostitched:set_structure_spawn_condition",
+  "priority": 8,
+  "structures": "#minecraft:large_mineshaft",
+  "spawn_condition": {
+    "type": "lithostitched:grid",
+    "radius": 25,
+    "distance_between_points": 16,
+    "condition": {
+      "type": "lithostitched:not",
+      "condition": {
+        "type": "lithostitched:all_of",
+        "conditions": [
+          {
+            "type": "lithostitched:sample_noise_router",
+            "target": "erosion",
+            "min_inclusive": -1,
+            "max_inclusive": -0.2
+          },
+          {
+            "type": "lithostitched:height_filter",
+            "range_type": "heightmap_relative",
+            "heightmap": "MOTION_BLOCKING_NO_LEAVES",
+            "permitted_range": {
+              "min_inclusive": -9,
+              "max_inclusive": 100
+            }
+          }
+        ]
+      }
+    },
+    "allowed_count": 0
+  }
+}

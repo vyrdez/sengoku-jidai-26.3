@@ -1,0 +1,17 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 94251327,
+    "separation": 30,
+	"frequency_reduction_method": "default",
+	"frequency": 0.6,
+	"spread_type": "triangular",
+    "spacing": 36
+  },
+  "structures": [
+    {
+      "structure": "minecraft:trial_chambers",
+      "weight": 1
+    }
+  ]
+}

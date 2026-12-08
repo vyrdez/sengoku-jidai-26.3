@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " OO",
+    "OO ",
+    "/  "
+  ],
+  "key": {
+    "/": "minecraft:stick",
+    "O": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "sengoku:golden_odachi",
+    "count": 1
+  }
+}

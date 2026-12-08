@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "sengoku:shinobi_spawn_egg"
+    },
+    "title": {
+      "translate": "sengoku.advancements.hunting_rats.title"
+    },
+    "description": {
+      "translate": "sengoku.advancements.hunting_rats.description"
+    },
+    "frame": "task",
+    "hidden": true
+  },
+  "parent": "minecraft:adventure/kill_a_mob",
+  "criteria": {
+    "giant_killed": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:illusioner",
+            "equipment": {}
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 175
+  }
+}

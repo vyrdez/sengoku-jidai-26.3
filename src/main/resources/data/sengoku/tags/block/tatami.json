@@ -1,0 +1,27 @@
+{
+  "replace": false,
+  "values": [
+    "sengoku:oak_tatami_block",
+    "sengoku:oak_tatami_mat",
+    "sengoku:black_pine_tatami_block",
+    "sengoku:black_pine_tatami_mat",
+    "sengoku:birch_tatami_block",
+    "sengoku:birch_tatami_mat",
+    "sengoku:keyaki_tatami_block",
+    "sengoku:keyaki_tatami_mat",
+    "sengoku:kiso_tatami_block",
+    "sengoku:kiso_tatami_mat",
+    "sengoku:dark_cedar_tatami_block",
+    "sengoku:dark_cedar_tatami_mat",
+    "sengoku:mangrove_tatami_block",
+    "sengoku:mangrove_tatami_mat",
+    "sengoku:sakura_tatami_block",
+    "sengoku:sakura_tatami_mat",
+    "sengoku:bamboo_tatami_block",
+    "sengoku:bamboo_tatami_mat",
+    "sengoku:bloodgood_tatami_block",
+    "sengoku:bloodgood_tatami_mat",
+    "sengoku:weeping_willow_tatami_block",
+    "sengoku:weeping_willow_tatami_mat"
+  ]
+}

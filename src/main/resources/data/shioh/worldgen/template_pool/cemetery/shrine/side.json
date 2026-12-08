@@ -1,0 +1,5 @@
+{
+  "name": "meme",
+  "fallback": "minecraft:empty",
+  "elements": []
+}

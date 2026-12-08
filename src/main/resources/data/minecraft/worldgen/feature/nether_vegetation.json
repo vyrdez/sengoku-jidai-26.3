@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": "minecraft:wither_rose",
+        "weight": 1
+      },
+      {
+        "data": "minecraft:dead_bush",
+        "weight": 25
+      },
+      {
+        "data": {
+          "id": "minecraft:tall_grass",
+          "properties": {
+            "half": "lower"
+          }
+        },
+        "weight": 10
+      },
+      {
+        "data": "minecraft:short_grass",
+        "weight": 40
+      },
+      {
+        "data": "minecraft:air",
+        "weight": 15
+      },
+      {
+        "data": "minecraft:fern",
+        "weight": 15
+      }
+    ]
+  }
+}

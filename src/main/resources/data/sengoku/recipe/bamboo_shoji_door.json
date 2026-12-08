@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "shoji_door",
+  "key": {
+    "#": "minecraft:bamboo_planks",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "SS",
+    " S",
+    "##"
+  ],
+  "result": {
+    "count": 3,
+    "id": "sengoku:bamboo_shoji_door"
+  }
+}

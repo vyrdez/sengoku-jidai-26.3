@@ -1,0 +1,37 @@
+# Gradle & Build
+.gradle/
+build/
+bin/
+out/
+libs/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.obsidian/
+.DS_Store
+Thumbs.db
+
+# Workspace / Scratch / Logs
+.agent/
+api-anything/
+backup/
+logs/
+memory/
+obscura/
+obscura-bin/
+staging_mojmap_src/
+staging_resources/
+staging_src/
+tasks/
+temp_classes/
+tools/
+compile_errors*.txt
+current_compile_errors.txt
+*.class
+*.canvas
+*.md
+!README.md

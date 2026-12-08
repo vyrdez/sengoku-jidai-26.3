@@ -1,0 +1,28 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:snowball",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:item_name": "\"Throwable Water\"",
+              "minecraft:custom_data": {
+                "multipack.throwable_water": 1
+              },
+              "minecraft:custom_model_data": {
+                "floats": [
+                  3330304.0
+                ]
+              },
+              "minecraft:enchantment_glint_override": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

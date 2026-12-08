@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "sengoku:ryoshin_upgrade_smithing_template",
+  "base": "minecraft:leather_leggings",
+  "addition": "sengoku:tattered_shinobi_cloth",
+  "result": {
+    "id": "sengoku:shinobi_sash"
+  }
+}

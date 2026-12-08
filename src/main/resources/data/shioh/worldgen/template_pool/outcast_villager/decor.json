@@ -1,0 +1,141 @@
+{
+  "name": "meme",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "minecraft:empty",
+        "location": "shioh:outcast_villager/decor/outcast_decor_shed1"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "minecraft:empty",
+        "location": "shioh:outcast_villager/decor/outcast_decor_shed2"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "minecraft:empty",
+        "location": "shioh:outcast_villager/decor/outcast_decor_shed3"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "minecraft:empty",
+        "location": "shioh:outcast_villager/decor/outcast_decor_shed4"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "minecraft:empty",
+        "location": "shioh:outcast_villager/decor/outcast_decor_shed5"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "minecraft:empty",
+        "location": "shioh:outcast_villager/decor/outcast_decor_shed6"
+      }
+    },
+    {
+      "weight": 5,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "minecraft:empty",
+        "location": "shioh:outcast_villager/decor/outcast_decor_shed7"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "minecraft:empty",
+        "location": "shioh:outcast_villager/decor/outcast_decor_fence1"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "minecraft:empty",
+        "location": "shioh:outcast_villager/decor/outcast_decor_fence2"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "minecraft:empty",
+        "location": "shioh:outcast_villager/decor/outcast_decor_fence3"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "minecraft:empty",
+        "location": "shioh:outcast_villager/decor/outcast_decor_wagon"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "minecraft:empty",
+        "location": "shioh:outcast_villager/decor/outcast_decor_watertower"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "minecraft:empty",
+        "location": "shioh:outcast_villager/decor/outcast_decor_lanterns1"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "minecraft:empty",
+        "location": "shioh:outcast_villager/decor/outcast_decor_logs1"
+      }
+    },
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "sengoku:terrain_filling",
+        "projection": "rigid",
+        "processors": "minecraft:empty",
+        "location": "shioh:outcast_villager/decor/outcast_decor_logs2"
+      }
+    }
+  ]
+}

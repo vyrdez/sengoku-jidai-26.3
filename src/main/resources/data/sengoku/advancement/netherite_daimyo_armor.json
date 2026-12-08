@@ -1,0 +1,50 @@
+{
+  "parent": "sengoku:daimyo_armor",
+  "criteria": {
+    "netherite_daimyo_armor": {
+      "conditions": {
+        "items": [
+          {
+            "items": "sengoku:netherite_daimyo_kabuto"
+          },
+          {
+            "items": "sengoku:netherite_daimyo_do"
+          },
+          {
+            "items": "sengoku:netherite_daimyo_haidate"
+          },
+          {
+            "items": "sengoku:netherite_daimyo_kusazuri"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "sengoku.advancements.netherite_daimyo_armor.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "sengoku:netherite_daimyo_do"
+    },
+
+    "title": {
+      "translate": "sengoku.advancements.netherite_daimyo_armor.title"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true,
+    "show_toast": true
+  },
+  "requirements": [
+    [
+      "netherite_daimyo_armor"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  },
+  "sends_telemetry_event": true
+}

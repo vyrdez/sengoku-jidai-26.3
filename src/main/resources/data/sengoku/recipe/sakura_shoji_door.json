@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "shoji_door",
+  "key": {
+    "#": "minecraft:cherry_planks",
+    "P": "minecraft:paper"
+  },
+  "pattern": [
+    "PP",
+    "PP",
+    "##"
+  ],
+  "result": {
+    "count": 3,
+    "id": "sengoku:sakura_shoji_door"
+  }
+}

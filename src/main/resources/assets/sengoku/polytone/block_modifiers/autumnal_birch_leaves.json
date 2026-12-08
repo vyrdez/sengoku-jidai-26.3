@@ -1,0 +1,17 @@
+{
+   "colormap": "shioh:colormap_foliage_autumnal_birch",
+   
+     "particle_emitters": [
+     {
+      "spawn_location":"center",
+      "particle": "shioh:falling_leaves_acacia_autumnal",
+      "chance": "0.05",
+      "x": "r.rand()", 
+      "z": "r.rand()",
+      "y": "-0.5",
+      "dx": "0",
+      "dy": "0",
+      "dz": "0"
+    }
+  ]
+}

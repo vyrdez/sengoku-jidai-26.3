@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "shioh:foliage/bushes/oak/bush_small",
+  "features": [
+    {
+      "chance": 0.01,
+      "feature": "minecraft:oak"
+    },
+    {
+      "chance": 0.03,
+      "feature": "shioh:foliage/bushes/acacia/bush_small"
+    },
+    {
+      "chance": 0.21,
+      "feature": "shioh:foliage/bushes/acacia/bush_medium"
+    },
+    {
+      "chance": 0.55,
+      "feature": "shioh:foliage/bushes/oak/bush_medium"
+    }
+  ]
+}

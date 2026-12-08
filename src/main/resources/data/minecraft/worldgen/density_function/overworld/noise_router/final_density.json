@@ -1,0 +1,77 @@
+{
+  "type": "minecraft:min",
+  "left": {
+    "type": "minecraft:min",
+    "left": {
+      "type": "minecraft:min",
+      "left": {
+        "type": "minecraft:squeeze",
+        "input": {
+          "type": "minecraft:mul",
+          "left": 0.64,
+          "right": {
+            "type": "minecraft:interpolated",
+            "input": {
+              "type": "minecraft:blend_density",
+              "input": {
+                "type": "minecraft:add",
+                "left": 0.1171875,
+                "right": {
+                  "type": "minecraft:mul",
+                  "left": {
+                    "type": "minecraft:gradient",
+                    "from_coordinate": -64,
+                    "to_coordinate": -40,
+                    "from_value": 0,
+                    "to_value": 1,
+                    "axis": "y"
+                  },
+                  "right": {
+                    "type": "minecraft:add",
+                    "left": -0.1,
+                    "right": {
+                      "type": "minecraft:add",
+                      "left": -1,
+                      "right": {
+                        "type": "minecraft:mul",
+                        "left": {
+                          "type": "minecraft:add",
+                          "left": "shioh:upper_slope",
+                          "right": {
+                            "type": "minecraft:gradient",
+                            "from_coordinate": 295,
+                            "to_coordinate": 310,
+                            "from_value": 0,
+                            "to_value": -3,
+                            "axis": "y"
+                          }
+                        },
+                        "right": {
+                          "type": "minecraft:add",
+                          "left": 1,
+                          "right": {
+                            "type": "minecraft:range_choice",
+                            "input": "shioh:overworld/depth",
+                            "min_inclusive": -1000000,
+                            "max_exclusive": 0.1,
+                            "when_in_range": "shioh:overworld/sloped_cheese",
+                            "when_out_of_range": "shioh:overworld/caves"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "cell_size_xz": 4,
+            "cell_size_y": 8
+          }
+        }
+      },
+      "right": "shioh:overworld/underground_river/total"
+    },
+    "right": "shioh:overworld/legacy/cliffs"
+  },
+  "right": "minecraft:overworld/caves/noodle"
+}

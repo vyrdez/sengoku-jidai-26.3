@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:cache",
+  "input": {
+    "type": "minecraft:add",
+    "left": {
+      "type": "minecraft:noise",
+      "noise": "shioh:ryugu/void/ring1",
+      "xz_scale": 0.75,
+      "y_scale": 0
+    },
+    "right": {
+      "type": "minecraft:mul",
+      "right": -1,
+      "left": {
+        "type": "minecraft:noise",
+        "noise": "shioh:ryugu/void/ring1",
+        "xz_scale": 0.72,
+        "y_scale": 0
+      }
+    }
+  }
+}

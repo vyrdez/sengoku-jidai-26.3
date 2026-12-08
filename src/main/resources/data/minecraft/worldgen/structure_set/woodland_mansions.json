@@ -1,0 +1,25 @@
+{
+  "placement": {
+	"exclusion_zone": {
+    "other_set": "minecraft:villages",
+    "chunk_count": 7
+    },
+    "type": "minecraft:random_spread",
+    "salt": 10387319,
+	"frequency_reduction_method": "default",
+	"frequency": 0.8,
+    "separation": 30,
+    "spacing": 90,
+    "spread_type": "triangular"
+  },
+  "structures": [
+    {
+      "structure": "minecraft:mansion",
+      "weight": 1
+    },
+    {
+      "structure": "shioh:winter_castle",
+      "weight": 1
+    }
+  ]
+}

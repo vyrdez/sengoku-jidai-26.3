@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "tatami_block",
+  "pattern": [
+    "##",
+    "//",
+    "//"
+  ],
+  "key": {
+    "#": "#minecraft:grass",
+    "/": "minecraft:crimson_planks"
+  },
+  "result": {
+    "id": "sengoku:bloodgood_tatami_block",
+    "count": 6
+  }
+}

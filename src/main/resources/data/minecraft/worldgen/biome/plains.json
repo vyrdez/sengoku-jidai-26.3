@@ -1,0 +1,241 @@
+{
+  "carvers": [
+    "minecraft:cave",
+    "minecraft:cave_extra_underground",
+    "minecraft:canyon"
+  ],
+  "downfall": 0.4,
+  "effects": {
+    "water_color": "#2585a0"
+  },
+  "features": [
+    [
+      "shioh:terrain/highland_stone_cliffs_surface",
+      "shioh:terrain/highland_stone_cliffs",
+      "shioh:terrain/stone_cliffs_sheer",
+      "shioh:terrain/crust_grass",
+      "shioh:terrain/onsen_calcite",
+      "shioh:terrain/onsen_deepslate",
+      "shioh:terrain/onsen_pools",
+      "shioh:terrain/scree"
+    ],
+    [
+      "minecraft:lake_lava_underground",
+      "minecraft:lake_lava_surface",
+      "shioh:terrain/base_mangrove_swamp_plains"
+    ],
+    [
+      "minecraft:amethyst_geode"
+    ],
+    [
+      "minecraft:monster_room",
+      "minecraft:monster_room_deep"
+    ],
+    [],
+    [],
+    [
+      "minecraft:ore_dirt",
+      "minecraft:ore_gravel",
+      "minecraft:ore_granite_upper",
+      "minecraft:ore_granite_lower",
+      "minecraft:ore_diorite_upper",
+      "minecraft:ore_diorite_lower",
+      "minecraft:ore_andesite_upper",
+      "minecraft:ore_andesite_lower",
+      "minecraft:ore_tuff",
+      "minecraft:ore_coal_upper",
+      "minecraft:ore_coal_lower",
+      "minecraft:ore_iron_upper",
+      "minecraft:ore_iron_middle",
+      "minecraft:ore_iron_small",
+      "minecraft:ore_gold",
+      "minecraft:ore_gold_lower",
+      "minecraft:ore_redstone",
+      "minecraft:ore_redstone_lower",
+      "minecraft:ore_diamond",
+      "minecraft:ore_diamond_large",
+      "minecraft:ore_diamond_buried",
+      "minecraft:ore_lapis",
+      "minecraft:ore_lapis_buried",
+      "minecraft:ore_copper",
+      "minecraft:underwater_magma",
+      "minecraft:disk_sand",
+      "minecraft:disk_clay",
+      "minecraft:disk_gravel",
+      "shioh:terrain/ore_shikkui_small",
+      "sengoku:iron_sand_in_river"
+    ],
+    [],
+    [
+      "minecraft:spring_water",
+      "minecraft:spring_lava",
+      "shioh:foliage/trees/transition/lite/trees_sakura",
+      "shioh:foliage/trees/transition/lite/trees_flower",
+      "shioh:foliage/trees/transition/grove"
+    ],
+    [
+      "minecraft:glow_lichen",
+      "shioh:foliage/trees/transition/maple",
+      "shioh:foliage/grass/patch_silver_grass_transition",
+      "shioh:foliage/trees/bamboo/bamboo_low",
+      "shioh:foliage/grass/pampas_patch",
+      "shioh:terrain/dirt_patches_edge",
+      "minecraft:patch_tall_grass_2",
+      "shioh:foliage/trees/transition/swamp",
+      "shioh:misc/mossy_rocks",
+      "shioh:foliage/trees/secondary/plains_tree",
+      "shioh:foliage/trees/secondary/plains_birch_tree",
+      "shioh:foliage/trees/swamp/weeping_mangrove_tree_rare",
+      "minecraft:flower_plains",
+      "minecraft:patch_grass_plain",
+      "minecraft:brown_mushroom_normal",
+      "minecraft:red_mushroom_normal",
+      "minecraft:patch_sugar_cane",
+      "minecraft:patch_pumpkin"
+    ],
+    [
+      "minecraft:freeze_top_layer",
+      "shioh:terrain/snow_patches_jagged_edges",
+      "shioh:misc/dense_steam",
+      "shioh:terrain/volcanic_extinction",
+      "shioh:terrain/replace_basalt_to_tuff",
+      "shioh:terrain/replace_basalt_to_deepslate"
+    ]
+  ],
+  "has_precipitation": true,
+  "temperature": 0.8,
+  "attributes": {
+    "minecraft:gameplay/natural_mob_spawns": {
+      "modifier": "overlay",
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "ambient": [
+            {
+              "type": "minecraft:bat",
+              "weight": 10,
+              "count": 8
+            }
+          ],
+          "axolotls": [],
+          "creature": [
+            {
+              "type": "minecraft:pig",
+              "weight": 10,
+              "count": 4
+            },
+            {
+              "type": "minecraft:parrot",
+              "weight": 10,
+              "count": 4
+            },
+            {
+              "type": "sengoku:red_crowned_crane",
+              "weight": 2,
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 1,
+                "max_inclusive": 2
+              }
+            },
+            {
+              "type": "minecraft:llama",
+              "weight": 3,
+              "count": 4
+            },
+            {
+              "type": "minecraft:horse",
+              "weight": 5,
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 2,
+                "max_inclusive": 6
+              }
+            },
+            {
+              "type": "minecraft:donkey",
+              "weight": 1,
+              "count": 1
+            },
+            {
+              "type": "minecraft:strider",
+              "weight": 2,
+              "count": 1
+            }
+          ],
+          "misc": [],
+          "monster": [
+            {
+              "type": "minecraft:spider",
+              "weight": 100,
+              "count": 4
+            },
+            {
+              "type": "minecraft:zombie",
+              "weight": 95,
+              "count": 4
+            },
+            {
+              "type": "sengoku:hitotsume_nyudo",
+              "weight": 10,
+              "count": 1
+            },
+            {
+              "type": "minecraft:zombie_villager",
+              "weight": 5,
+              "count": 1
+            },
+            {
+              "type": "minecraft:skeleton",
+              "weight": 70,
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 1,
+                "max_inclusive": 3
+              }
+            },
+            {
+              "type": "minecraft:creeper",
+              "weight": 50,
+              "count": 4
+            },
+            {
+              "type": "minecraft:slime",
+              "weight": 100,
+              "count": 4
+            },
+            {
+              "type": "minecraft:witch",
+              "weight": 5,
+              "count": 1
+            }
+          ],
+          "underground_water_creature": [
+            {
+              "type": "minecraft:glow_squid",
+              "weight": 10,
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 6
+              }
+            }
+          ],
+          "water_ambient": [],
+          "water_creature": []
+        }
+      }
+    },
+    "minecraft:visual/fog_color": "#c0d8ff",
+    "minecraft:visual/sky_color": "#78a7ff",
+    "minecraft:visual/water_fog_color": "#2585a0",
+    "minecraft:audio/ambient_sounds": {
+      "mood": {
+        "block_search_extent": 8,
+        "offset": 2.0,
+        "sound": "minecraft:ambient.cave",
+        "tick_delay": 6000
+      }
+    }
+  }
+}

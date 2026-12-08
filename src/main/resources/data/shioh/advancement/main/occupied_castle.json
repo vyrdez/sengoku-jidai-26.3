@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_helmet"
+    },
+    "title": {
+      "translate": "sengoku.advancements.occupied_castle.title"
+    },
+    "description": {
+      "translate": "sengoku.advancements.occupied_castle.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "shioh:main/fallen_clan",
+  "criteria": {
+    "minecraft:mansion": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "minecraft:mansion"
+            }
+          }
+        }
+      }
+    }
+  },
+  "sends_telemetry_event": false
+}

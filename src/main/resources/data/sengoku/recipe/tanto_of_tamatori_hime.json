@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "sengoku:seigun_upgrade_smithing_template",
+  "base": "sengoku:diamond_tanto",
+  "addition": "sengoku:broken_hilt_piece",
+  "result": {
+    "id": "sengoku:tanto_of_tamatori_hime"
+  }
+}

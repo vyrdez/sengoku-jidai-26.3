@@ -1,0 +1,23 @@
+{
+  "type": "lithostitched:set_structure_spawn_condition",
+  "priority": 2,
+  "structures": "#minecraft:flat_structures_small",
+  "spawn_condition": {
+    "type": "lithostitched:any_of",
+    "conditions": [
+      {
+        "type": "lithostitched:height_filter",
+        "range_type": "heightmap_relative",
+        "heightmap": "MOTION_BLOCKING_NO_LEAVES",
+        "permitted_range": {
+          "min_inclusive": -8,
+          "max_inclusive": 8
+        }
+      },
+      {
+        "type": "lithostitched:in_biome",
+        "biomes": "#minecraft:is_water"
+      }
+    ]
+  }
+}

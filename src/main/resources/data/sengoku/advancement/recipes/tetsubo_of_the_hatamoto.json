@@ -1,0 +1,61 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_base": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "sengoku:diamond_tetsubo"
+            ]
+          }
+        ]
+      }
+    },
+    "has_template": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "sengoku:seigun_upgrade_smithing_template"
+            ]
+          }
+        ]
+      }
+    },
+    "has_broken_piece": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "sengoku:broken_hilt_piece"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "sengoku:tetsubo_of_the_hatamoto"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_base",
+      "has_template",
+      "has_broken_piece",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "sengoku:tetsubo_of_the_hatamoto",
+      "sengoku:seigun_upgrade_smithing_template"
+    ]
+  }
+}

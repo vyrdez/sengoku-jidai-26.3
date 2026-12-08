@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "lacquered_log",
+  "key": {
+    "#": "minecraft:dark_oak_wood",
+    "S": "minecraft:slime_ball"
+  },
+  "pattern": [
+    "###",
+    "#S#",
+    "###"
+  ],
+  "result": {
+    "count": 8,
+    "id": "sengoku:lacquered_dark_cedar_wood"
+  }
+}

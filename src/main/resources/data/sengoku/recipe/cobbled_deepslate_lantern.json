@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "S": "minecraft:cobbled_deepslate",
+    "T": "minecraft:candle"
+  },
+  "pattern": [
+    " S ",
+    "STS",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "sengoku:cobbled_deepslate_lantern"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "paper",
+  "key": {
+    "#": "minecraft:bamboo",
+    "X": "minecraft:sugar_cane"
+  },
+  "pattern": [
+    "###",
+    "XXX",
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "id": "minecraft:paper"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": "minecraft:glowstone_dust",
+    "W": "minecraft:redstone"
+  },
+  "pattern": [
+    "#W",
+    "W#"
+  ],
+  "result": {
+    "id": "minecraft:shroomlight"
+  },
+  "show_notification": false
+}

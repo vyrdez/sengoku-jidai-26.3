@@ -1,0 +1,148 @@
+{
+  "feature": {
+    "type": "minecraft:simple_random_selector",
+    "features": [
+      {
+        "feature": {
+          "type": "minecraft:netherrack_replace_blobs",
+          "state": {
+            "id": "minecraft:smooth_basalt"
+          },
+          "target": {
+            "id": "minecraft:grass_block"
+          },
+          "radius": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 7,
+            "max_inclusive": 12
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:netherrack_replace_blobs",
+          "state": {
+            "id": "minecraft:smooth_basalt"
+          },
+          "target": {
+            "id": "minecraft:dirt"
+          },
+          "radius": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 7,
+            "max_inclusive": 12
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:netherrack_replace_blobs",
+          "state": {
+            "id": "minecraft:smooth_basalt"
+          },
+          "target": {
+            "id": "minecraft:packed_mud"
+          },
+          "radius": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 7,
+            "max_inclusive": 12
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:netherrack_replace_blobs",
+          "state": {
+            "id": "minecraft:smooth_basalt"
+          },
+          "target": {
+            "id": "minecraft:coarse_dirt"
+          },
+          "radius": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 7,
+            "max_inclusive": 12
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:netherrack_replace_blobs",
+          "state": {
+            "id": "minecraft:smooth_basalt"
+          },
+          "target": {
+            "id": "minecraft:rooted_dirt"
+          },
+          "radius": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 7,
+            "max_inclusive": 12
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:netherrack_replace_blobs",
+          "state": {
+            "id": "minecraft:smooth_basalt"
+          },
+          "target": {
+            "id": "minecraft:sand"
+          },
+          "radius": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 7,
+            "max_inclusive": 12
+          }
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:netherrack_replace_blobs",
+          "state": {
+            "id": "minecraft:deepslate",
+            "properties": {
+              "axis": "y"
+            }
+          },
+          "target": {
+            "id": "minecraft:stone"
+          },
+          "radius": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 7,
+            "max_inclusive": 12
+          }
+        },
+        "placement": []
+      }
+    ]
+  },
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 12
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:count",
+      "count": 2
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "absolute": 300
+      }
+    }
+  ]
+}

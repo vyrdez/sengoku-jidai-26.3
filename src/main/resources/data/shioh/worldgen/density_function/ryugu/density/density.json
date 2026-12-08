@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:add",
+  "left": {
+    "type": "minecraft:mul",
+    "left": -0.2,
+    "right": "shioh:ryugu/thing_i_stole_from_nullscape/global"
+  },
+  "right": {
+    "type": "minecraft:add",
+    "left": -0.165,
+    "right": {
+      "type": "minecraft:noise",
+      "noise": "shioh:ryugu/material/property/density",
+      "xz_scale": 1,
+      "y_scale": 1,
+      "shift_x": 0,
+      "shift_y": 0,
+      "shift_z": 0
+    }
+  }
+}

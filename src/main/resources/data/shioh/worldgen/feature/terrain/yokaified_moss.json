@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:ore",
+  "size": 64,
+  "discard_chance_on_air_exposure": 0,
+  "targets": [
+    {
+      "state": "minecraft:coarse_dirt",
+      "target": {
+        "predicate_type": "minecraft:block_match",
+        "block": "minecraft:moss_block"
+      }
+    }
+  ]
+}

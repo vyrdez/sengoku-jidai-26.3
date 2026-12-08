@@ -1,0 +1,50 @@
+{
+  "parent": "shioh:main/man_without_honor",
+  "criteria": {
+    "shinobi_armor": {
+      "conditions": {
+        "items": [
+          {
+            "items": "sengoku:shinobi_hood"
+          },
+          {
+            "items": "sengoku:shinobi_shoulder_plates"
+          },
+          {
+            "items": "sengoku:shinobi_sash"
+          },
+          {
+            "items": "sengoku:shinobi_thigh_guards"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "sengoku.advancements.shinobi_armor.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "sengoku:shinobi_shoulder_plates"
+    },
+
+    "title": {
+      "translate": "sengoku.advancements.shinobi_armor.title"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true,
+    "show_toast": true
+  },
+  "requirements": [
+    [
+      "shinobi_armor"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  },
+  "sends_telemetry_event": true
+}

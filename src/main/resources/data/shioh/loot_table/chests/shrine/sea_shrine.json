@@ -1,0 +1,119 @@
+{
+  "pools": [
+    {
+      "rolls": 5,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:chorus_fruit",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 5,
+              "max": 15,
+              "type": "minecraft:uniform"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": "minecraft:prismarine",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 15,
+              "max": 25,
+              "type": "minecraft:uniform"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": "minecraft:ender_eye",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 3,
+              "type": "minecraft:uniform"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": "sengoku:fermented_sake_of_water_breathing",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 1,
+              "max": 3,
+              "type": "minecraft:uniform"
+            }
+          }
+        },
+        {
+          "type": "item",
+          "name": "minecraft:golden_apple",
+          "modifier": {
+            "type": "minecraft:set_count",
+            "count": {
+              "min": 2,
+              "max": 5,
+              "type": "minecraft:uniform"
+            }
+          }
+        },
+        {
+          "type": "alternatives",
+          "children": [
+            {
+              "type": "item",
+              "name": "minecraft:salmon"
+            }
+          ],
+          "condition": {
+            "type": "minecraft:random_chance",
+            "chance": 0.2
+          }
+        },
+        {
+          "type": "alternatives",
+          "children": [
+            {
+              "type": "item",
+              "name": "minecraft:tide_armor_trim_smithing_template"
+            },
+            {
+              "type": "empty"
+            }
+          ],
+          "condition": {
+            "type": "minecraft:random_chance",
+            "chance": 3
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "minecraft:map",
+          "modifier": {
+            "type": "minecraft:exploration_map",
+            "destination": "#minecraft:on_ryugu_maps",
+            "decoration": "minecraft:jungle_temple",
+            "zoom": 3,
+            "search_radius": 50,
+            "skip_existing_chunks": true
+          },
+          "condition": {
+            "type": "minecraft:random_chance",
+            "chance": 0.35
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "type": "minecraft:add",
+  "left": {
+    "type": "minecraft:add",
+    "left": {
+      "type": "minecraft:add",
+      "left": {
+        "type": "minecraft:mul",
+        "left": 0.64,
+        "right": {
+          "type": "minecraft:blend_density",
+          "input": {
+            "type": "minecraft:add",
+            "left": -0.234375,
+            "right": {
+              "type": "minecraft:mul",
+              "left": {
+                "type": "minecraft:gradient",
+                "from_coordinate": 0,
+                "to_coordinate": 16,
+                "from_value": 0,
+                "to_value": 1,
+                "axis": "y"
+              },
+              "right": {
+                "type": "minecraft:add",
+                "left": 0.234375,
+                "right": {
+                  "type": "minecraft:add",
+                  "left": -23.4375,
+                  "right": {
+                    "type": "minecraft:mul",
+                    "left": {
+                      "type": "minecraft:gradient",
+                      "from_coordinate": 54,
+                      "to_coordinate": 312,
+                      "from_value": 1,
+                      "to_value": 0,
+                      "axis": "y"
+                    },
+                    "right": {
+                      "type": "minecraft:add",
+                      "left": 23.4375,
+                      "right": {
+                        "type": "minecraft:add",
+                        "left": {
+                          "type": "minecraft:mul",
+                          "left": 2,
+                          "right": {
+                            "type": "minecraft:end_outer_islands"
+                          }
+                        },
+                        "right": {
+                          "type": "minecraft:max",
+                          "left": {
+                            "type": "minecraft:mul",
+                            "left": 1.75,
+                            "right": "shioh:ryugu/island/bubble"
+                          },
+                          "right": {
+                            "type": "minecraft:mul",
+                            "left": 1.75,
+                            "right": "shioh:ryugu/island/bubble2"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "right": {
+        "type": "minecraft:mul",
+        "left": -10,
+        "right": {
+          "type": "minecraft:max",
+          "left": "shioh:ryugu/void/void_gauntlet",
+          "right": 0
+        }
+      }
+    },
+    "right": {
+      "type": "minecraft:gradient",
+      "from_coordinate": 10,
+      "to_coordinate": 15,
+      "from_value": -1.25,
+      "to_value": 0,
+      "axis": "y"
+    }
+  },
+  "right": {
+    "type": "minecraft:gradient",
+    "from_coordinate": 65,
+    "to_coordinate": 110,
+    "from_value": 0,
+    "to_value": -2,
+    "axis": "y"
+  }
+}

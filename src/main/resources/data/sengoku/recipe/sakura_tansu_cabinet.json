@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "tansu_cabinet",
+  "pattern": [
+    "///",
+    "/#/",
+    "///"
+  ],
+  "key": {
+    "#": "minecraft:chest",
+    "/": "minecraft:cherry_planks"
+  },
+  "result": {
+    "id": "sengoku:sakura_tansu_cabinet",
+    "count": 3
+  }
+}

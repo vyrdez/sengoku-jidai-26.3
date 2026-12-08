@@ -1,0 +1,68 @@
+{
+  "feature": {
+    "type": "minecraft:disk",
+    "state_provider": {
+      "fallback": {
+        "type": "minecraft:weighted",
+        "entries": [
+          {
+            "weight": 10,
+            "data": {
+              "id": "minecraft:stone"
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "id": "minecraft:mossy_cobblestone"
+            }
+          }
+        ]
+      },
+      "rules": [],
+      "type": "minecraft:rule_based"
+    },
+    "target": {
+      "type": "minecraft:matching_blocks",
+      "blocks": [
+        "minecraft:gravel"
+      ]
+    },
+    "radius": {
+      "type": "minecraft:clamped_normal",
+      "min_inclusive": 4,
+      "max_inclusive": 7,
+      "mean": 5.5,
+      "deviation": 1
+    },
+    "half_height": 2
+  },
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 25
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:any_of",
+        "predicates": [
+          {
+            "type": "minecraft:matching_fluids",
+            "fluids": "minecraft:empty"
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:netherite_upgrade_smithing_template",
+  "base": "sengoku:tanto_of_tamatori_hime",
+  "addition": "minecraft:netherite_ingot",
+  "result": {
+    "id": "sengoku:netherite_tanto_of_tamatori_hime"
+  }
+}

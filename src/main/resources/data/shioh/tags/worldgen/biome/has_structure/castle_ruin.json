@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+   "#shioh:collections/plains",
+   "#shioh:collections/forest",
+   "#shioh:collections/snowy_structures",
+   "minecraft:desert",
+   "minecraft:windswept_forest",
+   "minecraft:windswept_hills"
+  ]
+}

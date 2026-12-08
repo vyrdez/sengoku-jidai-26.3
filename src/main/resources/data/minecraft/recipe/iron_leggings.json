@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "sengoku:tamahagane_ingot",
+  "base": "minecraft:chainmail_leggings",
+  "result": {
+    "count": 1,
+    "id": "minecraft:iron_leggings"
+  },
+  "template": "sengoku:tamahagane_upgrade_smithing_template"
+}

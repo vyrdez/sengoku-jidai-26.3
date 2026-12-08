@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:random_selector",
+  "default": {
+    "feature": "minecraft:fancy_oak_bees_0002",
+    "placement": []
+  },
+  "features": [
+    {
+      "chance": 0.33333334,
+      "feature": {
+        "feature": "minecraft:fancy_oak_bees_0002",
+        "placement": []
+      }
+    }
+  ]
+}

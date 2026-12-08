@@ -1,0 +1,16 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:wheat",
+    "sengoku:rice",
+    "sengoku:ramie_fiber",
+    "minecraft:carrot",
+    "minecraft:potato",
+    "minecraft:beetroot",
+    "minecraft:pumpkin",
+    "minecraft:nether_wart",
+    "minecraft:cocoa_beans",
+    "minecraft:torchflower_seeds",
+    "minecraft:pitcher_pod"
+  ]
+}

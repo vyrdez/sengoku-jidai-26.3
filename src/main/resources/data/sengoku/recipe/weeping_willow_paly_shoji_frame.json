@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "shoji_frame",
+  "key": {
+    "S": "sengoku:weeping_willow_paly_shoji_panel",
+    "#": "minecraft:glass_pane"
+  },
+  "pattern": [
+    "###",
+    "#S#",
+    "###"
+  ],
+  "result": {
+    "count": 8,
+    "id": "sengoku:weeping_willow_paly_shoji_frame"
+  }
+}

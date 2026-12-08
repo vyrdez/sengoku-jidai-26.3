@@ -1,0 +1,52 @@
+{
+  "feature": "shioh:foliage/trees/hotspring/trees_hotsprings_autumnal",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": {
+        "type": "minecraft:weighted_list",
+        "distribution": [
+          {
+            "data": 30,
+            "weight": 9
+          },
+          {
+            "data": 31,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:surface_water_depth_filter",
+      "max_water_depth": 0
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR"
+    },
+    {
+      "type": "lithostitched:condition",
+      "condition": {
+        "type": "lithostitched:grid",
+        "radius": 12,
+        "distance_between_points": 6,
+        "condition": {
+          "type": "lithostitched:in_biome",
+          "biomes": [
+            "minecraft:badlands",
+            "minecraft:wooded_badlands",
+            "minecraft:savanna_plateau"
+          ]
+        },
+        "allowed_count": 0
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "sengoku:bloodgood_paly_shoji_door",
+            "state": {
+              "half": "lower"
+            }
+          },
+          "name": "sengoku:bloodgood_paly_shoji_door"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ]
+}

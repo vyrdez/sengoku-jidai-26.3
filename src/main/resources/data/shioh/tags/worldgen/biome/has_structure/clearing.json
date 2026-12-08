@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:ice_spikes",
+    "minecraft:jungle",
+    "minecraft:bamboo_jungle",
+    "minecraft:windswept_hills",
+    "minecraft:windswept_forest",
+    "minecraft:dark_forest",
+    "minecraft:flower_forest",
+    "minecraft:wooded_badlands",
+    "minecraft:old_growth_birch_forest",
+    "minecraft:mushroom_fields"
+  ]
+}

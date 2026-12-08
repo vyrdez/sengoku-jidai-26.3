@@ -1,0 +1,199 @@
+{
+  "feature": "minecraft:trees_water",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": {
+        "type": "minecraft:weighted_list",
+        "distribution": [
+          {
+            "data": 0,
+            "weight": 9
+          },
+          {
+            "data": 1,
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:surface_water_depth_filter",
+      "max_water_depth": 1
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "OCEAN_FLOOR"
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_block_tag",
+        "offset": [
+          0,
+          -1,
+          0
+        ],
+        "tag": "minecraft:dirt"
+      }
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:all_of",
+        "predicates": [
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                0,
+                -1,
+                0
+              ],
+              "blocks": [
+                "minecraft:muddy_mangrove_roots",
+                "minecraft:farmland",
+                "minecraft:moss_block"
+              ]
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                10,
+                -1,
+                0
+              ],
+              "blocks": [
+                "minecraft:muddy_mangrove_roots",
+                "minecraft:farmland",
+                "minecraft:moss_block"
+              ]
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                -10,
+                -1,
+                0
+              ],
+              "blocks": [
+                "minecraft:muddy_mangrove_roots",
+                "minecraft:farmland",
+                "minecraft:moss_block"
+              ]
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                0,
+                -1,
+                10
+              ],
+              "blocks": [
+                "minecraft:muddy_mangrove_roots",
+                "minecraft:farmland",
+                "minecraft:moss_block"
+              ]
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                0,
+                -1,
+                -10
+              ],
+              "blocks": [
+                "minecraft:muddy_mangrove_roots",
+                "minecraft:farmland",
+                "minecraft:moss_block"
+              ]
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                10,
+                -1,
+                10
+              ],
+              "blocks": [
+                "minecraft:muddy_mangrove_roots",
+                "minecraft:farmland",
+                "minecraft:moss_block"
+              ]
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                10,
+                -1,
+                -10
+              ],
+              "blocks": [
+                "minecraft:muddy_mangrove_roots",
+                "minecraft:farmland",
+                "minecraft:moss_block"
+              ]
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                -10,
+                -1,
+                10
+              ],
+              "blocks": [
+                "minecraft:muddy_mangrove_roots",
+                "minecraft:farmland",
+                "minecraft:moss_block"
+              ]
+            }
+          },
+          {
+            "type": "minecraft:not",
+            "predicate": {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                -10,
+                -1,
+                -10
+              ],
+              "blocks": [
+                "minecraft:muddy_mangrove_roots",
+                "minecraft:farmland",
+                "minecraft:moss_block"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

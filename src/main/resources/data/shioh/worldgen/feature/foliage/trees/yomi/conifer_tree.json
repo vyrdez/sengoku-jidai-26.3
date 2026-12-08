@@ -1,0 +1,231 @@
+{
+  "type": "minecraft:random_selector",
+  "default": {
+    "feature": {
+      "type": "minecraft:tree",
+      "decorators": [
+        {
+          "type": "minecraft:attached_to_leaves",
+          "probability": 0.1,
+          "exclusion_radius_xz": 2,
+          "exclusion_radius_y": 2,
+          "required_empty_blocks": 1,
+          "block_provider": {
+            "id": "sengoku:soul_paper_lantern",
+            "properties": {
+              "hanging": "true",
+              "waterlogged": "false"
+            }
+          },
+          "directions": [
+            "down"
+          ]
+        },
+        {
+          "type": "minecraft:attached_to_leaves",
+          "probability": 0.2,
+          "exclusion_radius_xz": 1,
+          "exclusion_radius_y": 2,
+          "required_empty_blocks": 1,
+          "block_provider": {
+            "id": "minecraft:sculk_catalyst"
+          },
+          "directions": [
+            "down"
+          ]
+        },
+        {
+          "type": "minecraft:leave_vine",
+          "probability": 0.2
+        }
+      ],
+      "dirt_provider": {
+        "id": "minecraft:netherrack"
+      },
+      "foliage_placer": {
+        "type": "minecraft:acacia_foliage_placer",
+        "offset": 1,
+        "radius": {
+          "type": "minecraft:constant",
+          "value": 1
+        }
+      },
+      "foliage_provider": {
+        "type": "minecraft:weighted",
+        "entries": [
+          {
+            "data": {
+              "id": "minecraft:spruce_leaves",
+              "properties": {
+                "persistent": "false",
+                "waterlogged": "false"
+              }
+            },
+            "weight": 1
+          }
+        ]
+      },
+      "ignore_vines": true,
+      "minimum_size": {
+        "type": "minecraft:two_layers_feature_size",
+        "limit": 0,
+        "lower_size": 0,
+        "min_clipped_height": 10,
+        "upper_size": 0
+      },
+      "trunk_placer": {
+        "type": "minecraft:fancy_trunk_placer",
+        "base_height": 10,
+        "height_rand_a": 4,
+        "height_rand_b": 8
+      },
+      "trunk_provider": {
+        "id": "minecraft:dark_oak_wood",
+        "properties": {
+          "axis": "y"
+        }
+      },
+      "below_trunk_provider": "minecraft:soil_beneath_tree"
+    },
+    "placement": [
+      {
+        "type": "minecraft:rarity_filter",
+        "chance": 5
+      }
+    ]
+  },
+  "features": [
+    {
+      "chance": 0.5,
+      "feature": {
+        "feature": {
+          "type": "minecraft:tree",
+          "decorators": [
+            {
+              "type": "minecraft:alter_ground",
+              "provider": {
+                "type": "minecraft:rule_based",
+                "rules": [
+                  {
+                    "if_true": {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": [
+                        "minecraft:netherrack",
+                        "minecraft:soul_soil",
+                        "minecraft:soul_sand",
+                        "minecraft:crimson_nylium",
+                        "minecraft:warped_nylium",
+                        "minecraft:mycelium",
+                        "minecraft:grass_block",
+                        "minecraft:dirt",
+                        "minecraft:basalt",
+                        "minecraft:blackstone"
+                      ]
+                    },
+                    "then": {
+                      "id": "minecraft:mycelium"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "type": "minecraft:attached_to_leaves",
+              "probability": 0.1,
+              "exclusion_radius_xz": 2,
+              "exclusion_radius_y": 2,
+              "required_empty_blocks": 1,
+              "block_provider": {
+                "id": "sengoku:soul_paper_lantern",
+                "properties": {
+                  "hanging": "true",
+                  "waterlogged": "false"
+                }
+              },
+              "directions": [
+                "down"
+              ]
+            }
+          ],
+          "dirt_provider": {
+            "id": "minecraft:netherrack"
+          },
+          "foliage_placer": {
+            "type": "minecraft:fancy_foliage_placer",
+            "offset": 1,
+            "radius": {
+              "type": "minecraft:constant",
+              "value": 4
+            },
+            "height": 3
+          },
+          "foliage_provider": {
+            "type": "minecraft:weighted",
+            "entries": [
+              {
+                "data": {
+                  "id": "minecraft:air"
+                },
+                "weight": 10
+              },
+              {
+                "data": {
+                  "id": "minecraft:dead_bubble_coral",
+                  "properties": {
+                    "waterlogged": "false"
+                  }
+                },
+                "weight": 6
+              },
+              {
+                "data": {
+                  "id": "minecraft:dead_brain_coral",
+                  "properties": {
+                    "waterlogged": "false"
+                  }
+                },
+                "weight": 4
+              },
+              {
+                "data": {
+                  "id": "minecraft:dead_fire_coral",
+                  "properties": {
+                    "waterlogged": "false"
+                  }
+                },
+                "weight": 3
+              }
+            ]
+          },
+          "ignore_vines": true,
+          "minimum_size": {
+            "type": "minecraft:two_layers_feature_size",
+            "limit": 0,
+            "lower_size": 0,
+            "min_clipped_height": 16,
+            "upper_size": 0
+          },
+          "trunk_placer": {
+            "type": "minecraft:fancy_trunk_placer",
+            "base_height": 15,
+            "height_rand_a": 4,
+            "height_rand_b": 8
+          },
+          "trunk_provider": {
+            "id": "minecraft:warped_hyphae",
+            "properties": {
+              "axis": "y"
+            }
+          },
+          "below_trunk_provider": "minecraft:soil_beneath_tree"
+        },
+        "placement": [
+          {
+            "type": "minecraft:rarity_filter",
+            "chance": 15
+          }
+        ]
+      }
+    }
+  ]
+}

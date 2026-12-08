@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "sengoku:umi_bozu_spawn_egg"
+    },
+    "title": {
+      "translate": "sengoku.advancements.kill_umibozu.title"
+    },
+    "description": {
+      "translate": "sengoku.advancements.kill_umibozu.description"
+    },
+    "frame": "task",
+    "hidden": true
+  },
+  "parent": "shioh:yokai/root",
+  "criteria": {
+    "giant_killed": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "sengoku:umi_bozu"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "experience": 475
+  }
+}

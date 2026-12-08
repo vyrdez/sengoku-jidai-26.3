@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_birch_planks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["minecraft:birch_planks"]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "sengoku:birch_checkered_shoji_door",
+      "sengoku:birch_checkered_double_shoji_door",
+      "sengoku:birch_checkered_triple_shoji_door",
+      "sengoku:birch_checkered_shoji_panel",
+      "sengoku:birch_paly_shoji_door",
+      "sengoku:birch_paly_double_shoji_door",
+      "sengoku:birch_paly_triple_shoji_door",
+      "sengoku:birch_paly_shoji_panel",
+      "sengoku:birch_shoji_door",
+      "sengoku:birch_double_shoji_door",
+      "sengoku:birch_triple_shoji_door",
+      "sengoku:birch_shoji_panel",
+      "sengoku:birch_covered_shoji_frame",
+      "sengoku:birch_checkered_shoji_frame",
+      "sengoku:birch_paly_shoji_frame",
+      "sengoku:birch_shoji_frame",
+      "sengoku:birch_tatami_block",
+      "sengoku:birch_tatami_mat",
+	  "shioh:birch_slab_to_plank"
+    ]
+  }
+}

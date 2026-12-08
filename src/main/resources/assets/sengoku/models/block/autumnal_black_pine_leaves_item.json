@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/leaves_2",
+  "textures": {
+    "all": "sengoku:block/autumnal_black_pine_leaves_item",
+    "bushy": "sengoku:block/bushy_autumnal_black_pine_leaves_item"
+  }
+}

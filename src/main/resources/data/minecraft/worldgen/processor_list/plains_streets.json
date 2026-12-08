@@ -1,0 +1,667 @@
+{
+  "processors": [
+    {
+      "processor_type": "minecraft:protected_blocks",
+      "value": "#minecraft:stupid_ass_plants"
+    },
+    {
+      "processor_type": "minecraft:rule",
+      "rules": [
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:grass_block",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_slab",
+            "properties": {
+              "type": "top",
+              "waterlogged": "true"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:dirt_path",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_slab",
+            "properties": {
+              "type": "top",
+              "waterlogged": "true"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:coarse_dirt",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "north",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:dirt_path",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "north",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:grass_block",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "north",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:grass_block",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "west",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:coarse_dirt",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "west",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:dirt_path",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "west",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:gravel",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_slab",
+            "properties": {
+              "type": "top",
+              "waterlogged": "true"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:gravel",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "north",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:gravel",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "west",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:andesite",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_slab",
+            "properties": {
+              "type": "top",
+              "waterlogged": "true"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:andesite",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "north",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:andesite",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "west",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:cobblestone",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_slab",
+            "properties": {
+              "type": "top",
+              "waterlogged": "true"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:cobblestone",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "north",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:cobblestone",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "west",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:mossy_cobblestone",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_slab",
+            "properties": {
+              "type": "top",
+              "waterlogged": "true"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:mossy_cobblestone",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "north",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:mossy_cobblestone",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "west",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:stone",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_slab",
+            "properties": {
+              "type": "top",
+              "waterlogged": "true"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:stone",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "north",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:stone",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "west",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:moss_block",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_slab",
+            "properties": {
+              "type": "top",
+              "waterlogged": "true"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:moss_block",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "north",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:moss_block",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "west",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:stone_bricks",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_slab",
+            "properties": {
+              "type": "top",
+              "waterlogged": "true"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:stone_bricks",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "north",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:stone_bricks",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "west",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:mossy_stone_bricks",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_slab",
+            "properties": {
+              "type": "top",
+              "waterlogged": "true"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:mossy_stone_bricks",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "north",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:mossy_stone_bricks",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "west",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:dead_brain_coral_block",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_slab",
+            "properties": {
+              "type": "top",
+              "waterlogged": "true"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:dead_brain_coral_block",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "north",
+              "half": "top"
+            }
+          }
+        },
+        {
+          "location_predicate": {
+            "predicate_type": "minecraft:block_match",
+            "block": "minecraft:water"
+          },
+          "input_predicate": {
+            "predicate_type": "minecraft:random_block_match",
+            "block": "minecraft:dead_brain_coral_block",
+            "probability": 0.8
+          },
+          "output_state": {
+            "id": "minecraft:spruce_trapdoor",
+            "properties": {
+              "waterlogged": "true",
+              "facing": "west",
+              "half": "top"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

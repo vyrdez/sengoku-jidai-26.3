@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": "minecraft:warped_fungus",
+        "weight": 4
+      },
+      {
+        "data": "minecraft:dead_bush",
+        "weight": 7
+      },
+      {
+        "data": "minecraft:nether_sprouts",
+        "weight": 25
+      },
+      {
+        "data": "minecraft:short_grass",
+        "weight": 40
+      },
+      {
+        "data": "minecraft:air",
+        "weight": 15
+      },
+      {
+        "data": "minecraft:fern",
+        "weight": 25
+      },
+      {
+        "data": "minecraft:warped_roots",
+        "weight": 10
+      }
+    ]
+  }
+}

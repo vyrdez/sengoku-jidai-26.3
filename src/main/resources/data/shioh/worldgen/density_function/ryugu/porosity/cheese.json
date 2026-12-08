@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:interpolated",
+  "input": {
+    "type": "minecraft:min",
+    "left": {
+      "type": "minecraft:min",
+      "left": "shioh:ryugu/porosity/bubble_small",
+      "right": "shioh:ryugu/porosity/bubble_medium"
+    },
+    "right": "shioh:ryugu/porosity/bubble_large"
+  },
+  "cell_size_xz": 4,
+  "cell_size_y": 8
+}

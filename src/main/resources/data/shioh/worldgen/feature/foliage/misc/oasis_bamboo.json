@@ -1,0 +1,58 @@
+{
+  "type": "minecraft:block_column",
+  "direction": "up",
+  "allowed_placement": {
+    "type": "minecraft:matching_blocks",
+    "blocks": [
+      "minecraft:air"
+    ]
+  },
+  "prioritize_tip": true,
+  "layers": [
+    {
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 5,
+        "max_inclusive": 7
+      },
+      "provider": {
+        "id": "minecraft:bamboo",
+        "properties": {
+          "age": "0",
+          "leaves": "none",
+          "stage": "1"
+        }
+      }
+    },
+    {
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 2,
+        "max_inclusive": 3
+      },
+      "provider": {
+        "id": "minecraft:bamboo",
+        "properties": {
+          "age": "0",
+          "leaves": "small",
+          "stage": "1"
+        }
+      }
+    },
+    {
+      "height": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 2,
+        "max_inclusive": 3
+      },
+      "provider": {
+        "id": "minecraft:bamboo",
+        "properties": {
+          "age": "0",
+          "leaves": "large",
+          "stage": "1"
+        }
+      }
+    }
+  ]
+}
